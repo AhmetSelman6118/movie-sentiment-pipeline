@@ -1,0 +1,1001 @@
+movie_id,imdb_id,title,release_year,duration_minutes,genres,imdb_rating,director,votes
+1,tt1000001,Movie Title 1,1976,159,"Horror, Drama, Action",7.1,Quentin Tarantino,851463
+2,tt1000002,Movie Title 2,1971,143,"Action, History, Biography",9.6,Martin Scorsese,1126296
+3,tt1000003,Movie Title 3,2001,136,Sci-Fi,9.9,Greta Gerwig,1117376
+4,tt1000004,Movie Title 4,1976,144,"Animation, Crime, Western",9.4,Martin Scorsese,738581
+5,tt1000005,Movie Title 5,1985,121,"Drama, Western",7.1,Greta Gerwig,268806
+6,tt1000006,Movie Title 6,2005,158,Action,7.0,Bong Joon Ho,331607
+7,tt1000007,Movie Title 7,1978,94,"Horror, Western, Sci-Fi",9.8,Quentin Tarantino,1512694
+8,tt1000008,Movie Title 8,2017,99,Sci-Fi,7.7,Greta Gerwig,1345875
+9,tt1000009,Movie Title 9,2003,165,"Sci-Fi, Horror, Thriller",9.1,Christopher Nolan,1733289
+10,tt1000010,Movie Title 10,1977,158,Biography,7.3,Greta Gerwig,272083
+11,tt1000011,Movie Title 11,2000,153,"Biography, Drama",9.5,Bong Joon Ho,1459578
+12,tt1000012,Movie Title 12,1970,101,"Action, Thriller, Drama",7.6,Christopher Nolan,1878690
+13,tt1000013,Movie Title 13,2016,90,Western,9.0,Bong Joon Ho,1855009
+14,tt1000014,Movie Title 14,2018,116,"Fantasy, Crime",9.6,Greta Gerwig,525439
+15,tt1000015,Movie Title 15,1972,130,Crime,9.0,Quentin Tarantino,1663955
+16,tt1000016,Movie Title 16,2019,124,"History, Animation, Action",7.5,Steven Spielberg,438334
+17,tt1000017,Movie Title 17,1980,131,"Fantasy, Biography, Adventure",9.4,Greta Gerwig,280098
+18,tt1000018,Movie Title 18,1990,112,Drama,7.3,Greta Gerwig,109202
+19,tt1000019,Movie Title 19,1987,157,"Crime, Sci-Fi, Fantasy",8.9,Martin Scorsese,1690790
+20,tt1000020,Movie Title 20,1979,143,"Thriller, Adventure",9.0,Greta Gerwig,1384030
+21,tt1000021,Movie Title 21,2004,90,Fantasy,7.4,Quentin Tarantino,1634044
+22,tt1000022,Movie Title 22,2014,141,Action,7.2,Christopher Nolan,1262671
+23,tt1000023,Movie Title 23,1979,108,"Horror, Biography",9.8,Hayao Miyazaki,1107386
+24,tt1000024,Movie Title 24,2020,168,"Thriller, Drama, Animation",9.6,Martin Scorsese,676995
+25,tt1000025,Movie Title 25,1978,114,"History, Western, Horror",8.2,Greta Gerwig,232160
+26,tt1000026,Movie Title 26,2015,145,"Animation, Horror",7.8,Bong Joon Ho,1910744
+27,tt1000027,Movie Title 27,1978,134,"Biography, Adventure, Drama",7.6,Bong Joon Ho,283694
+28,tt1000028,Movie Title 28,1975,90,"Fantasy, Crime, Adventure",7.7,Greta Gerwig,1127843
+29,tt1000029,Movie Title 29,2005,176,"Action, Romance, Horror",7.1,Quentin Tarantino,1476830
+30,tt1000030,Movie Title 30,2003,115,"Crime, Sci-Fi, Fantasy",9.4,Steven Spielberg,461554
+31,tt1000031,Movie Title 31,1972,93,Drama,9.0,Bong Joon Ho,70720
+32,tt1000032,Movie Title 32,1974,143,"Action, Animation, Horror",8.2,Christopher Nolan,657221
+33,tt1000033,Movie Title 33,1972,156,"Thriller, Romance, Western",8.9,Martin Scorsese,1236755
+34,tt1000034,Movie Title 34,2020,104,"History, Western, Action",8.1,Hayao Miyazaki,851086
+35,tt1000035,Movie Title 35,1979,129,Action,7.4,Steven Spielberg,1329654
+36,tt1000036,Movie Title 36,1997,92,Horror,8.2,Steven Spielberg,85411
+37,tt1000037,Movie Title 37,1994,101,Sci-Fi,8.9,Christopher Nolan,955503
+38,tt1000038,Movie Title 38,1988,112,"Crime, Western",8.1,Martin Scorsese,294917
+39,tt1000039,Movie Title 39,1986,150,Drama,7.9,Christopher Nolan,13618
+40,tt1000040,Movie Title 40,1989,151,"Western, Biography, Romance",9.1,Steven Spielberg,665010
+41,tt1000041,Movie Title 41,2016,173,History,8.9,Quentin Tarantino,54284
+42,tt1000042,Movie Title 42,1982,97,Crime,9.4,Hayao Miyazaki,304626
+43,tt1000043,Movie Title 43,1971,90,Animation,8.0,Steven Spielberg,402936
+44,tt1000044,Movie Title 44,2012,108,"Romance, Thriller",8.2,Bong Joon Ho,93561
+45,tt1000045,Movie Title 45,1995,107,Crime,8.1,Hayao Miyazaki,11954
+46,tt1000046,Movie Title 46,1994,127,"Romance, Action",9.7,Hayao Miyazaki,1740619
+47,tt1000047,Movie Title 47,1985,140,"Adventure, Sci-Fi, Romance",9.4,Hayao Miyazaki,1717166
+48,tt1000048,Movie Title 48,2017,153,"Drama, Thriller, Sci-Fi",8.1,Bong Joon Ho,1879202
+49,tt1000049,Movie Title 49,1989,166,"Animation, Fantasy, Sci-Fi",7.7,Martin Scorsese,1616335
+50,tt1000050,Movie Title 50,1971,132,"Animation, Crime",7.8,Christopher Nolan,1195176
+51,tt1000051,Movie Title 51,1982,135,"Horror, Animation, Sci-Fi",9.7,Bong Joon Ho,1816369
+52,tt1000052,Movie Title 52,2016,132,"Thriller, Drama, Crime",9.9,Quentin Tarantino,112613
+53,tt1000053,Movie Title 53,1999,142,"Animation, Biography, Romance",9.2,Martin Scorsese,1694679
+54,tt1000054,Movie Title 54,2001,153,"History, Action, Western",9.8,Quentin Tarantino,291367
+55,tt1000055,Movie Title 55,1991,126,Sci-Fi,7.2,Quentin Tarantino,735963
+56,tt1000056,Movie Title 56,1977,157,"Drama, Thriller, Western",9.0,Christopher Nolan,440842
+57,tt1000057,Movie Title 57,1989,113,"Action, Crime",9.8,Hayao Miyazaki,788204
+58,tt1000058,Movie Title 58,1971,104,Adventure,8.1,Hayao Miyazaki,252087
+59,tt1000059,Movie Title 59,2023,90,Adventure,8.5,Hayao Miyazaki,414834
+60,tt1000060,Movie Title 60,2021,93,"Crime, Drama, Romance",9.6,Bong Joon Ho,1015580
+61,tt1000061,Movie Title 61,1978,140,Romance,7.5,Martin Scorsese,800064
+62,tt1000062,Movie Title 62,1977,129,"Crime, Horror, Drama",8.8,Hayao Miyazaki,1604336
+63,tt1000063,Movie Title 63,1989,146,"Romance, Western",7.0,Bong Joon Ho,1906090
+64,tt1000064,Movie Title 64,2022,109,"Horror, Western",7.2,Christopher Nolan,987189
+65,tt1000065,Movie Title 65,1991,168,"Action, Fantasy, Sci-Fi",7.6,Hayao Miyazaki,1436996
+66,tt1000066,Movie Title 66,1989,98,Romance,9.4,Bong Joon Ho,1030262
+67,tt1000067,Movie Title 67,2006,112,Romance,9.1,Greta Gerwig,907001
+68,tt1000068,Movie Title 68,2009,108,"Romance, Animation, Crime",9.6,Bong Joon Ho,314342
+69,tt1000069,Movie Title 69,2010,127,Western,7.2,Quentin Tarantino,68580
+70,tt1000070,Movie Title 70,1985,100,"Fantasy, Sci-Fi",9.7,Steven Spielberg,1143586
+71,tt1000071,Movie Title 71,2010,101,Animation,9.9,Steven Spielberg,803821
+72,tt1000072,Movie Title 72,1974,111,Sci-Fi,8.1,Bong Joon Ho,252317
+73,tt1000073,Movie Title 73,1997,127,"Horror, Romance, Biography",7.3,Bong Joon Ho,1819949
+74,tt1000074,Movie Title 74,1977,154,"Adventure, Western, History",7.1,Greta Gerwig,1953250
+75,tt1000075,Movie Title 75,2010,126,"Drama, Romance, Animation",7.4,Greta Gerwig,1420803
+76,tt1000076,Movie Title 76,1971,154,Horror,8.2,Hayao Miyazaki,164391
+77,tt1000077,Movie Title 77,2003,176,"Animation, Biography",9.3,Martin Scorsese,1183047
+78,tt1000078,Movie Title 78,2012,114,Animation,7.5,Hayao Miyazaki,443240
+79,tt1000079,Movie Title 79,1998,146,"Crime, Adventure",7.5,Hayao Miyazaki,1149839
+80,tt1000080,Movie Title 80,1977,123,"Action, Thriller",9.8,Greta Gerwig,873050
+81,tt1000081,Movie Title 81,1980,150,"History, Adventure, Sci-Fi",7.3,Quentin Tarantino,1015862
+82,tt1000082,Movie Title 82,1980,127,"Romance, Horror",7.3,Christopher Nolan,1781218
+83,tt1000083,Movie Title 83,2001,149,"Western, Biography",9.6,Greta Gerwig,303710
+84,tt1000084,Movie Title 84,2004,145,"Action, History, Romance",8.8,Quentin Tarantino,1855240
+85,tt1000085,Movie Title 85,1994,126,"Fantasy, Romance, Western",9.2,Hayao Miyazaki,1356606
+86,tt1000086,Movie Title 86,1991,167,"Thriller, Horror, Romance",9.8,Greta Gerwig,1941536
+87,tt1000087,Movie Title 87,2010,180,"Adventure, Animation, Thriller",9.0,Bong Joon Ho,1575312
+88,tt1000088,Movie Title 88,1995,177,"Sci-Fi, Crime",8.3,Bong Joon Ho,195810
+89,tt1000089,Movie Title 89,1978,136,Adventure,8.7,Martin Scorsese,1802174
+90,tt1000090,Movie Title 90,1970,130,Western,8.4,Quentin Tarantino,1240915
+91,tt1000091,Movie Title 91,1970,121,Thriller,7.0,Quentin Tarantino,356046
+92,tt1000092,Movie Title 92,1992,150,Western,7.7,Bong Joon Ho,847708
+93,tt1000093,Movie Title 93,1994,153,"Horror, Crime, Fantasy",8.2,Christopher Nolan,1364570
+94,tt1000094,Movie Title 94,2019,134,Animation,7.6,Christopher Nolan,966969
+95,tt1000095,Movie Title 95,2008,150,"Adventure, Horror",8.6,Steven Spielberg,1486427
+96,tt1000096,Movie Title 96,1978,162,"Western, Biography, Sci-Fi",9.7,Greta Gerwig,64400
+97,tt1000097,Movie Title 97,1997,177,Adventure,9.4,Martin Scorsese,169742
+98,tt1000098,Movie Title 98,1979,92,"Fantasy, Romance, Drama",8.5,Hayao Miyazaki,1866263
+99,tt1000099,Movie Title 99,1987,110,Sci-Fi,7.3,Quentin Tarantino,774506
+100,tt1000100,Movie Title 100,1972,155,Fantasy,8.2,Christopher Nolan,1667311
+101,tt1000101,Movie Title 101,1995,153,Animation,9.9,Hayao Miyazaki,810799
+102,tt1000102,Movie Title 102,1975,125,"Adventure, Thriller, Crime",8.1,Bong Joon Ho,414720
+103,tt1000103,Movie Title 103,2019,166,"Biography, Sci-Fi, History",9.2,Christopher Nolan,975280
+104,tt1000104,Movie Title 104,1993,94,"Romance, History",9.2,Steven Spielberg,1401490
+105,tt1000105,Movie Title 105,1970,95,Animation,9.4,Greta Gerwig,1145088
+106,tt1000106,Movie Title 106,1988,122,Drama,8.5,Hayao Miyazaki,840223
+107,tt1000107,Movie Title 107,1975,177,Western,8.6,Bong Joon Ho,1643163
+108,tt1000108,Movie Title 108,1984,120,"Sci-Fi, Romance",7.6,Steven Spielberg,536987
+109,tt1000109,Movie Title 109,2019,161,Romance,9.7,Christopher Nolan,1835366
+110,tt1000110,Movie Title 110,1978,91,"Drama, Adventure, Action",7.3,Steven Spielberg,1158607
+111,tt1000111,Movie Title 111,1974,115,Biography,8.5,Greta Gerwig,462043
+112,tt1000112,Movie Title 112,1992,140,"Biography, Western",7.5,Christopher Nolan,890462
+113,tt1000113,Movie Title 113,1991,126,"Western, Adventure, Sci-Fi",9.7,Quentin Tarantino,1267734
+114,tt1000114,Movie Title 114,1970,101,Adventure,9.8,Quentin Tarantino,297884
+115,tt1000115,Movie Title 115,1985,125,"Adventure, Thriller, Action",9.3,Greta Gerwig,1329979
+116,tt1000116,Movie Title 116,2012,179,"Action, Biography, Romance",7.9,Hayao Miyazaki,177174
+117,tt1000117,Movie Title 117,1989,109,"Western, Horror, Sci-Fi",9.0,Christopher Nolan,1846744
+118,tt1000118,Movie Title 118,1996,100,"History, Animation",7.5,Greta Gerwig,186493
+119,tt1000119,Movie Title 119,1996,134,"Adventure, Horror",9.4,Greta Gerwig,1865136
+120,tt1000120,Movie Title 120,2001,90,"History, Animation, Romance",9.2,Quentin Tarantino,1518162
+121,tt1000121,Movie Title 121,1977,100,Biography,8.0,Greta Gerwig,675560
+122,tt1000122,Movie Title 122,2019,99,"Sci-Fi, Western, Thriller",9.7,Bong Joon Ho,1998518
+123,tt1000123,Movie Title 123,2003,107,Sci-Fi,8.2,Hayao Miyazaki,1736641
+124,tt1000124,Movie Title 124,1974,94,Drama,8.9,Hayao Miyazaki,80940
+125,tt1000125,Movie Title 125,1995,129,"Thriller, Sci-Fi, Action",8.7,Bong Joon Ho,1004179
+126,tt1000126,Movie Title 126,2021,149,"Western, Action",7.1,Bong Joon Ho,970792
+127,tt1000127,Movie Title 127,2021,157,Animation,8.7,Hayao Miyazaki,1446454
+128,tt1000128,Movie Title 128,2009,105,"Crime, Drama",8.0,Christopher Nolan,401841
+129,tt1000129,Movie Title 129,2023,102,"Action, Crime, Western",8.4,Martin Scorsese,225037
+130,tt1000130,Movie Title 130,2019,98,Biography,7.9,Christopher Nolan,1566357
+131,tt1000131,Movie Title 131,2003,102,Crime,7.4,Greta Gerwig,376786
+132,tt1000132,Movie Title 132,2010,113,"Animation, History",7.6,Hayao Miyazaki,625830
+133,tt1000133,Movie Title 133,1987,151,Fantasy,8.1,Quentin Tarantino,26421
+134,tt1000134,Movie Title 134,2003,139,Romance,7.1,Christopher Nolan,1254539
+135,tt1000135,Movie Title 135,2000,99,"Fantasy, Crime",8.4,Quentin Tarantino,1226711
+136,tt1000136,Movie Title 136,1992,137,"Fantasy, Horror, Biography",8.3,Hayao Miyazaki,268305
+137,tt1000137,Movie Title 137,1996,125,"Western, Thriller, Adventure",8.1,Martin Scorsese,666635
+138,tt1000138,Movie Title 138,2020,111,"History, Biography",9.5,Bong Joon Ho,1288142
+139,tt1000139,Movie Title 139,2021,158,"Animation, Sci-Fi, Western",9.6,Christopher Nolan,495021
+140,tt1000140,Movie Title 140,2001,90,"Crime, Fantasy, Thriller",8.2,Hayao Miyazaki,1050441
+141,tt1000141,Movie Title 141,2011,91,"Fantasy, Animation",7.8,Greta Gerwig,1431434
+142,tt1000142,Movie Title 142,1990,110,"Action, Crime",9.1,Martin Scorsese,1109977
+143,tt1000143,Movie Title 143,2009,107,"Animation, Drama",7.7,Quentin Tarantino,113741
+144,tt1000144,Movie Title 144,1973,144,"Crime, Thriller",9.5,Quentin Tarantino,418281
+145,tt1000145,Movie Title 145,2019,120,Fantasy,8.4,Martin Scorsese,1706888
+146,tt1000146,Movie Title 146,1989,151,"Thriller, Drama, Western",9.8,Quentin Tarantino,1915053
+147,tt1000147,Movie Title 147,1977,122,Fantasy,7.3,Quentin Tarantino,225467
+148,tt1000148,Movie Title 148,2014,131,Drama,7.8,Steven Spielberg,240895
+149,tt1000149,Movie Title 149,1994,125,Thriller,7.7,Hayao Miyazaki,1244712
+150,tt1000150,Movie Title 150,1977,140,Biography,8.8,Greta Gerwig,1994254
+151,tt1000151,Movie Title 151,1980,177,Adventure,7.4,Bong Joon Ho,795732
+152,tt1000152,Movie Title 152,2020,158,"Animation, Crime, Adventure",8.0,Martin Scorsese,1837018
+153,tt1000153,Movie Title 153,1998,171,"Action, Biography, Animation",9.5,Hayao Miyazaki,1007917
+154,tt1000154,Movie Title 154,2009,176,Western,8.3,Quentin Tarantino,221757
+155,tt1000155,Movie Title 155,2005,127,Romance,7.9,Bong Joon Ho,1402687
+156,tt1000156,Movie Title 156,2005,175,"Adventure, Thriller, Action",8.6,Christopher Nolan,802093
+157,tt1000157,Movie Title 157,2004,148,"History, Fantasy, Thriller",9.8,Hayao Miyazaki,1254618
+158,tt1000158,Movie Title 158,1988,147,"Thriller, History, Horror",9.2,Steven Spielberg,1291172
+159,tt1000159,Movie Title 159,2006,91,Crime,8.7,Hayao Miyazaki,1851020
+160,tt1000160,Movie Title 160,2004,152,"Romance, Biography, Horror",7.7,Steven Spielberg,81153
+161,tt1000161,Movie Title 161,1993,126,"Romance, Horror, Thriller",7.9,Bong Joon Ho,651078
+162,tt1000162,Movie Title 162,2004,168,Adventure,8.1,Quentin Tarantino,1870153
+163,tt1000163,Movie Title 163,1972,137,"Action, Drama",9.5,Quentin Tarantino,597548
+164,tt1000164,Movie Title 164,1979,150,Biography,7.9,Christopher Nolan,1394017
+165,tt1000165,Movie Title 165,2019,162,Animation,8.1,Steven Spielberg,358812
+166,tt1000166,Movie Title 166,1986,140,"Drama, Western, Fantasy",9.8,Steven Spielberg,1926577
+167,tt1000167,Movie Title 167,2001,99,"Horror, Drama",8.4,Martin Scorsese,781825
+168,tt1000168,Movie Title 168,1986,108,Romance,9.2,Quentin Tarantino,409937
+169,tt1000169,Movie Title 169,1998,95,"History, Adventure",7.6,Christopher Nolan,1760277
+170,tt1000170,Movie Title 170,2003,138,"History, Western, Action",9.1,Martin Scorsese,1200577
+171,tt1000171,Movie Title 171,1974,140,"Horror, Biography, Adventure",7.5,Quentin Tarantino,296143
+172,tt1000172,Movie Title 172,1970,91,"Drama, Sci-Fi, Action",9.1,Bong Joon Ho,857416
+173,tt1000173,Movie Title 173,2005,147,"Western, Fantasy, Action",9.3,Bong Joon Ho,589257
+174,tt1000174,Movie Title 174,2023,149,"History, Sci-Fi",7.1,Hayao Miyazaki,614363
+175,tt1000175,Movie Title 175,1970,131,"Romance, Thriller, Sci-Fi",8.8,Bong Joon Ho,1138706
+176,tt1000176,Movie Title 176,1978,105,Fantasy,7.8,Greta Gerwig,1523480
+177,tt1000177,Movie Title 177,1999,101,"Crime, Biography",9.3,Hayao Miyazaki,1386196
+178,tt1000178,Movie Title 178,1984,156,"Drama, Thriller",9.7,Hayao Miyazaki,613291
+179,tt1000179,Movie Title 179,1983,177,"Action, Sci-Fi",9.3,Quentin Tarantino,460123
+180,tt1000180,Movie Title 180,1974,120,"Biography, Fantasy",7.5,Christopher Nolan,232415
+181,tt1000181,Movie Title 181,2021,117,"Thriller, Fantasy",9.3,Hayao Miyazaki,1024322
+182,tt1000182,Movie Title 182,1990,136,"Drama, Crime, Western",7.6,Quentin Tarantino,772113
+183,tt1000183,Movie Title 183,1971,121,"Romance, Fantasy, History",8.2,Quentin Tarantino,1789818
+184,tt1000184,Movie Title 184,2021,132,"Romance, Action, Thriller",7.1,Bong Joon Ho,1573876
+185,tt1000185,Movie Title 185,1981,150,"Drama, Thriller",7.2,Hayao Miyazaki,1832390
+186,tt1000186,Movie Title 186,1982,109,Crime,9.8,Hayao Miyazaki,456387
+187,tt1000187,Movie Title 187,2004,120,"Adventure, Animation, Drama",8.7,Hayao Miyazaki,746449
+188,tt1000188,Movie Title 188,1983,103,Thriller,7.4,Martin Scorsese,799014
+189,tt1000189,Movie Title 189,1978,128,Sci-Fi,7.5,Hayao Miyazaki,855685
+190,tt1000190,Movie Title 190,1988,108,"Adventure, Animation, Western",9.6,Steven Spielberg,1619416
+191,tt1000191,Movie Title 191,1978,114,"Sci-Fi, Western",7.6,Quentin Tarantino,49639
+192,tt1000192,Movie Title 192,1980,154,Fantasy,7.2,Hayao Miyazaki,1980190
+193,tt1000193,Movie Title 193,1985,163,"History, Fantasy",8.0,Hayao Miyazaki,1346071
+194,tt1000194,Movie Title 194,1971,109,"Thriller, Animation",7.8,Quentin Tarantino,964051
+195,tt1000195,Movie Title 195,1999,116,Drama,7.4,Bong Joon Ho,910470
+196,tt1000196,Movie Title 196,1980,158,"Biography, Crime",8.6,Quentin Tarantino,1239955
+197,tt1000197,Movie Title 197,1985,140,"Action, History, Crime",7.5,Martin Scorsese,1720639
+198,tt1000198,Movie Title 198,2001,169,Animation,7.9,Greta Gerwig,851743
+199,tt1000199,Movie Title 199,1970,160,"History, Animation",8.3,Christopher Nolan,170929
+200,tt1000200,Movie Title 200,2001,162,Horror,8.1,Martin Scorsese,491712
+201,tt1000201,Movie Title 201,1991,148,"Romance, Western",8.1,Quentin Tarantino,412699
+202,tt1000202,Movie Title 202,2005,126,"Thriller, Horror",9.6,Greta Gerwig,46855
+203,tt1000203,Movie Title 203,2006,99,Western,7.7,Steven Spielberg,820875
+204,tt1000204,Movie Title 204,1976,144,Thriller,9.9,Hayao Miyazaki,591351
+205,tt1000205,Movie Title 205,1987,126,Fantasy,8.4,Christopher Nolan,1280584
+206,tt1000206,Movie Title 206,1985,130,"Western, Animation, Fantasy",9.8,Hayao Miyazaki,634209
+207,tt1000207,Movie Title 207,1987,138,"Romance, Fantasy, Crime",9.0,Martin Scorsese,1172746
+208,tt1000208,Movie Title 208,1981,90,"Adventure, Animation",8.8,Christopher Nolan,1978446
+209,tt1000209,Movie Title 209,2014,93,"Animation, Action",7.9,Greta Gerwig,1425699
+210,tt1000210,Movie Title 210,1992,158,"Sci-Fi, Western",9.3,Greta Gerwig,384899
+211,tt1000211,Movie Title 211,2016,166,Crime,7.8,Martin Scorsese,1538613
+212,tt1000212,Movie Title 212,1993,91,"Action, Fantasy",8.7,Hayao Miyazaki,1233848
+213,tt1000213,Movie Title 213,1979,101,History,8.1,Steven Spielberg,408819
+214,tt1000214,Movie Title 214,1981,151,"Biography, Crime",9.2,Martin Scorsese,358177
+215,tt1000215,Movie Title 215,1985,141,"Crime, Horror, History",8.3,Steven Spielberg,316036
+216,tt1000216,Movie Title 216,2011,98,Fantasy,7.4,Martin Scorsese,84565
+217,tt1000217,Movie Title 217,2023,162,"Horror, Fantasy",7.7,Hayao Miyazaki,948744
+218,tt1000218,Movie Title 218,2019,116,"Western, Biography, Drama",7.8,Martin Scorsese,1905886
+219,tt1000219,Movie Title 219,1978,90,"Drama, Adventure, Western",9.3,Christopher Nolan,1187791
+220,tt1000220,Movie Title 220,2005,122,Fantasy,7.0,Quentin Tarantino,679053
+221,tt1000221,Movie Title 221,1989,166,"Fantasy, Crime, Sci-Fi",7.6,Steven Spielberg,1821368
+222,tt1000222,Movie Title 222,2014,98,Crime,8.1,Steven Spielberg,1548738
+223,tt1000223,Movie Title 223,1985,172,"Sci-Fi, Action",7.3,Christopher Nolan,389990
+224,tt1000224,Movie Title 224,1997,112,"Action, Drama, Crime",7.1,Hayao Miyazaki,1134586
+225,tt1000225,Movie Title 225,2004,164,Adventure,7.1,Hayao Miyazaki,1721143
+226,tt1000226,Movie Title 226,1976,139,Animation,9.4,Quentin Tarantino,1285136
+227,tt1000227,Movie Title 227,1980,157,"Fantasy, Thriller, Romance",7.2,Steven Spielberg,989338
+228,tt1000228,Movie Title 228,1982,126,"Sci-Fi, Biography",7.2,Steven Spielberg,326360
+229,tt1000229,Movie Title 229,2015,105,"Crime, Action, Biography",7.4,Christopher Nolan,1661105
+230,tt1000230,Movie Title 230,2019,93,Western,9.7,Greta Gerwig,1741357
+231,tt1000231,Movie Title 231,1970,175,"Fantasy, Thriller, History",7.8,Christopher Nolan,960202
+232,tt1000232,Movie Title 232,1993,113,Animation,7.6,Bong Joon Ho,1323826
+233,tt1000233,Movie Title 233,1991,148,Animation,9.6,Bong Joon Ho,1685003
+234,tt1000234,Movie Title 234,1975,120,"Horror, Western, Action",7.9,Martin Scorsese,430735
+235,tt1000235,Movie Title 235,2005,109,"Horror, Drama, Sci-Fi",7.9,Steven Spielberg,519276
+236,tt1000236,Movie Title 236,2023,135,Western,7.4,Christopher Nolan,1922822
+237,tt1000237,Movie Title 237,1997,147,"Adventure, Fantasy",7.6,Hayao Miyazaki,1485357
+238,tt1000238,Movie Title 238,1991,110,"Adventure, Thriller",7.8,Greta Gerwig,1140809
+239,tt1000239,Movie Title 239,2023,131,"Western, Adventure, Sci-Fi",9.5,Martin Scorsese,546352
+240,tt1000240,Movie Title 240,1989,166,Thriller,9.2,Greta Gerwig,432319
+241,tt1000241,Movie Title 241,1997,150,"Fantasy, Drama",7.7,Martin Scorsese,1032567
+242,tt1000242,Movie Title 242,2017,94,"Biography, Drama, Western",9.0,Hayao Miyazaki,585392
+243,tt1000243,Movie Title 243,1998,91,"Biography, Action",9.0,Steven Spielberg,600869
+244,tt1000244,Movie Title 244,1987,103,"Western, Drama",9.5,Greta Gerwig,641375
+245,tt1000245,Movie Title 245,2007,95,"Biography, Romance, History",7.9,Martin Scorsese,20368
+246,tt1000246,Movie Title 246,2016,130,"Action, Adventure, Romance",7.8,Quentin Tarantino,1709446
+247,tt1000247,Movie Title 247,2000,170,"Western, Drama",9.6,Steven Spielberg,1904163
+248,tt1000248,Movie Title 248,2008,153,Biography,8.0,Martin Scorsese,1093017
+249,tt1000249,Movie Title 249,2015,142,"Fantasy, Drama",8.1,Christopher Nolan,1341859
+250,tt1000250,Movie Title 250,1984,107,Action,9.6,Bong Joon Ho,1200705
+251,tt1000251,Movie Title 251,2000,152,"Animation, Sci-Fi",7.6,Bong Joon Ho,272621
+252,tt1000252,Movie Title 252,2013,98,Fantasy,7.5,Greta Gerwig,1968676
+253,tt1000253,Movie Title 253,1996,100,Fantasy,8.6,Greta Gerwig,745054
+254,tt1000254,Movie Title 254,2011,141,"Crime, Sci-Fi",7.5,Steven Spielberg,81168
+255,tt1000255,Movie Title 255,1977,121,"Horror, Romance",8.0,Steven Spielberg,907106
+256,tt1000256,Movie Title 256,2008,139,"Biography, Sci-Fi, Thriller",9.3,Quentin Tarantino,317049
+257,tt1000257,Movie Title 257,2006,128,Crime,8.5,Martin Scorsese,1828783
+258,tt1000258,Movie Title 258,1999,102,History,7.4,Quentin Tarantino,384159
+259,tt1000259,Movie Title 259,1994,96,Biography,9.2,Greta Gerwig,1224238
+260,tt1000260,Movie Title 260,1975,101,"Thriller, Drama, Western",9.0,Quentin Tarantino,1163125
+261,tt1000261,Movie Title 261,1997,103,"Thriller, Sci-Fi",8.7,Bong Joon Ho,326494
+262,tt1000262,Movie Title 262,1992,103,"History, Horror",8.4,Bong Joon Ho,1858567
+263,tt1000263,Movie Title 263,2001,149,Fantasy,8.6,Hayao Miyazaki,136517
+264,tt1000264,Movie Title 264,1972,142,"Animation, Biography, Horror",8.5,Quentin Tarantino,1990294
+265,tt1000265,Movie Title 265,1998,117,"Crime, Romance",9.0,Martin Scorsese,690981
+266,tt1000266,Movie Title 266,2012,95,"Fantasy, Action",9.2,Bong Joon Ho,945607
+267,tt1000267,Movie Title 267,2002,138,"Action, Thriller",7.5,Bong Joon Ho,1595045
+268,tt1000268,Movie Title 268,2022,178,"Action, Biography, Drama",7.4,Bong Joon Ho,28317
+269,tt1000269,Movie Title 269,1985,109,"Western, Biography",7.8,Hayao Miyazaki,469177
+270,tt1000270,Movie Title 270,2014,163,Biography,9.1,Christopher Nolan,524496
+271,tt1000271,Movie Title 271,2002,146,"Fantasy, Biography",9.5,Martin Scorsese,1988066
+272,tt1000272,Movie Title 272,1995,177,"Adventure, Action",9.1,Bong Joon Ho,861474
+273,tt1000273,Movie Title 273,2005,141,Thriller,7.5,Steven Spielberg,26291
+274,tt1000274,Movie Title 274,2007,151,Sci-Fi,7.2,Martin Scorsese,1773495
+275,tt1000275,Movie Title 275,1994,93,Western,7.1,Hayao Miyazaki,466065
+276,tt1000276,Movie Title 276,2017,169,"Western, Sci-Fi",7.7,Steven Spielberg,769158
+277,tt1000277,Movie Title 277,2022,160,"Fantasy, Adventure, Horror",8.7,Christopher Nolan,287927
+278,tt1000278,Movie Title 278,2021,170,Action,7.6,Martin Scorsese,1663832
+279,tt1000279,Movie Title 279,1992,159,Fantasy,7.5,Steven Spielberg,1757994
+280,tt1000280,Movie Title 280,2013,175,"Drama, Crime",8.5,Steven Spielberg,905786
+281,tt1000281,Movie Title 281,1984,150,"Sci-Fi, Crime, Animation",7.8,Quentin Tarantino,1676579
+282,tt1000282,Movie Title 282,2016,141,"Thriller, Adventure, Western",8.9,Steven Spielberg,563484
+283,tt1000283,Movie Title 283,2018,158,"Horror, Sci-Fi, Fantasy",7.5,Martin Scorsese,438582
+284,tt1000284,Movie Title 284,2019,180,"Western, Biography, Thriller",7.3,Hayao Miyazaki,883382
+285,tt1000285,Movie Title 285,2022,161,History,7.4,Steven Spielberg,416106
+286,tt1000286,Movie Title 286,1985,158,"Fantasy, Crime, Action",9.0,Greta Gerwig,1881655
+287,tt1000287,Movie Title 287,2020,90,Adventure,8.5,Hayao Miyazaki,656010
+288,tt1000288,Movie Title 288,1997,125,"Adventure, Horror",7.6,Hayao Miyazaki,183503
+289,tt1000289,Movie Title 289,2020,135,"Horror, Biography",8.5,Martin Scorsese,482279
+290,tt1000290,Movie Title 290,1995,168,"Horror, Drama",9.3,Bong Joon Ho,1414707
+291,tt1000291,Movie Title 291,1989,133,History,8.4,Hayao Miyazaki,1860104
+292,tt1000292,Movie Title 292,1989,148,"Crime, Sci-Fi",7.5,Bong Joon Ho,559489
+293,tt1000293,Movie Title 293,1974,150,History,8.4,Quentin Tarantino,1385341
+294,tt1000294,Movie Title 294,1975,136,"Western, Thriller, Biography",7.2,Quentin Tarantino,1828738
+295,tt1000295,Movie Title 295,1999,102,"Adventure, Fantasy, Romance",8.6,Steven Spielberg,786503
+296,tt1000296,Movie Title 296,1971,96,Thriller,9.6,Greta Gerwig,1201651
+297,tt1000297,Movie Title 297,2001,100,"Western, Crime",7.1,Quentin Tarantino,1458615
+298,tt1000298,Movie Title 298,2001,164,"Crime, Adventure",7.9,Bong Joon Ho,621315
+299,tt1000299,Movie Title 299,1978,179,"Romance, Thriller",8.3,Quentin Tarantino,490166
+300,tt1000300,Movie Title 300,1974,105,"Crime, Sci-Fi",8.2,Greta Gerwig,1546177
+301,tt1000301,Movie Title 301,1998,104,Fantasy,8.3,Greta Gerwig,1659014
+302,tt1000302,Movie Title 302,2021,99,Action,7.1,Bong Joon Ho,233252
+303,tt1000303,Movie Title 303,2003,164,"Biography, Western",7.5,Quentin Tarantino,1299480
+304,tt1000304,Movie Title 304,1970,110,Sci-Fi,9.6,Hayao Miyazaki,396980
+305,tt1000305,Movie Title 305,1970,132,"Adventure, Action",9.1,Bong Joon Ho,404995
+306,tt1000306,Movie Title 306,1988,130,Fantasy,9.1,Hayao Miyazaki,613380
+307,tt1000307,Movie Title 307,2003,101,Horror,9.7,Martin Scorsese,1905307
+308,tt1000308,Movie Title 308,1980,140,Crime,8.7,Quentin Tarantino,686376
+309,tt1000309,Movie Title 309,1988,160,History,9.0,Greta Gerwig,276126
+310,tt1000310,Movie Title 310,1982,112,"Animation, Adventure, Action",9.5,Steven Spielberg,184947
+311,tt1000311,Movie Title 311,2001,167,"Animation, Thriller, Western",9.3,Martin Scorsese,1669235
+312,tt1000312,Movie Title 312,2023,108,Horror,7.8,Greta Gerwig,907100
+313,tt1000313,Movie Title 313,2003,104,"Adventure, Drama",7.7,Greta Gerwig,390098
+314,tt1000314,Movie Title 314,1970,163,"Romance, Crime, Fantasy",8.3,Quentin Tarantino,933746
+315,tt1000315,Movie Title 315,2009,143,"Horror, Biography",9.5,Martin Scorsese,1860627
+316,tt1000316,Movie Title 316,1998,165,Animation,9.7,Steven Spielberg,1819076
+317,tt1000317,Movie Title 317,2010,149,Romance,9.9,Greta Gerwig,1209455
+318,tt1000318,Movie Title 318,2001,164,Animation,9.3,Quentin Tarantino,700336
+319,tt1000319,Movie Title 319,1976,144,"Sci-Fi, Animation",7.7,Christopher Nolan,731582
+320,tt1000320,Movie Title 320,1980,94,"History, Drama, Action",8.8,Bong Joon Ho,1530160
+321,tt1000321,Movie Title 321,1986,94,"Biography, Action, Fantasy",7.6,Bong Joon Ho,1459341
+322,tt1000322,Movie Title 322,2011,152,Thriller,9.8,Christopher Nolan,1449094
+323,tt1000323,Movie Title 323,1988,134,"Biography, Animation",7.1,Greta Gerwig,524086
+324,tt1000324,Movie Title 324,2007,93,"Adventure, Crime, Horror",7.9,Greta Gerwig,1500087
+325,tt1000325,Movie Title 325,1983,126,"Drama, Horror",8.3,Martin Scorsese,1334287
+326,tt1000326,Movie Title 326,1985,177,Action,7.3,Martin Scorsese,304375
+327,tt1000327,Movie Title 327,2018,134,"Biography, Romance, Western",7.6,Christopher Nolan,444150
+328,tt1000328,Movie Title 328,1995,160,Biography,9.0,Steven Spielberg,1504579
+329,tt1000329,Movie Title 329,1979,160,"Western, Crime, Horror",8.7,Steven Spielberg,381105
+330,tt1000330,Movie Title 330,1999,140,Sci-Fi,9.7,Greta Gerwig,35898
+331,tt1000331,Movie Title 331,2021,146,"Sci-Fi, Romance",8.9,Bong Joon Ho,19721
+332,tt1000332,Movie Title 332,2005,102,"Action, Adventure, Thriller",8.1,Steven Spielberg,600363
+333,tt1000333,Movie Title 333,2000,170,"Thriller, Western",8.6,Greta Gerwig,283266
+334,tt1000334,Movie Title 334,1973,120,"Drama, Western, Crime",9.1,Hayao Miyazaki,117547
+335,tt1000335,Movie Title 335,1975,173,History,7.5,Christopher Nolan,248423
+336,tt1000336,Movie Title 336,1984,140,"Action, Romance, Western",7.3,Greta Gerwig,40538
+337,tt1000337,Movie Title 337,2009,161,Drama,7.6,Greta Gerwig,1638574
+338,tt1000338,Movie Title 338,2010,142,"Romance, Sci-Fi, Adventure",7.6,Martin Scorsese,522991
+339,tt1000339,Movie Title 339,1970,170,"Crime, Fantasy, Biography",9.9,Martin Scorsese,586983
+340,tt1000340,Movie Title 340,2000,142,"Adventure, Sci-Fi, Biography",8.3,Greta Gerwig,341400
+341,tt1000341,Movie Title 341,1978,145,"Crime, Thriller",8.6,Bong Joon Ho,667518
+342,tt1000342,Movie Title 342,1999,128,Adventure,8.8,Hayao Miyazaki,630190
+343,tt1000343,Movie Title 343,1973,158,"Sci-Fi, Fantasy, Romance",8.5,Steven Spielberg,697935
+344,tt1000344,Movie Title 344,1978,168,"Drama, Biography",7.9,Bong Joon Ho,663098
+345,tt1000345,Movie Title 345,2003,138,"Fantasy, Western",9.3,Greta Gerwig,1871751
+346,tt1000346,Movie Title 346,1970,141,"Fantasy, Western",7.6,Hayao Miyazaki,613280
+347,tt1000347,Movie Title 347,1986,104,"Crime, Thriller",8.1,Greta Gerwig,1362240
+348,tt1000348,Movie Title 348,1975,105,Adventure,8.1,Martin Scorsese,475852
+349,tt1000349,Movie Title 349,1986,137,Horror,8.9,Christopher Nolan,1170937
+350,tt1000350,Movie Title 350,1993,142,"Biography, Crime, Romance",8.3,Christopher Nolan,1442491
+351,tt1000351,Movie Title 351,2011,127,"Drama, Animation",8.8,Christopher Nolan,1906727
+352,tt1000352,Movie Title 352,1975,93,"Sci-Fi, Fantasy, Drama",8.0,Quentin Tarantino,480245
+353,tt1000353,Movie Title 353,1999,126,Sci-Fi,9.2,Hayao Miyazaki,641554
+354,tt1000354,Movie Title 354,1991,117,Adventure,7.4,Greta Gerwig,180338
+355,tt1000355,Movie Title 355,1989,164,"Adventure, History, Drama",7.9,Martin Scorsese,1038707
+356,tt1000356,Movie Title 356,2023,154,Adventure,9.6,Greta Gerwig,1359142
+357,tt1000357,Movie Title 357,2005,149,"Adventure, Fantasy, Crime",9.2,Martin Scorsese,1172760
+358,tt1000358,Movie Title 358,1987,164,Crime,9.3,Greta Gerwig,807821
+359,tt1000359,Movie Title 359,1982,179,"Thriller, Drama",9.6,Hayao Miyazaki,358394
+360,tt1000360,Movie Title 360,1977,99,Sci-Fi,9.6,Hayao Miyazaki,124896
+361,tt1000361,Movie Title 361,1978,145,"Sci-Fi, Drama, Biography",8.4,Greta Gerwig,467770
+362,tt1000362,Movie Title 362,1970,141,"Action, Adventure",8.0,Greta Gerwig,1676545
+363,tt1000363,Movie Title 363,2019,132,Animation,7.0,Greta Gerwig,1470950
+364,tt1000364,Movie Title 364,1983,157,Western,9.7,Bong Joon Ho,1095353
+365,tt1000365,Movie Title 365,2009,128,"Drama, Thriller",8.8,Martin Scorsese,1447846
+366,tt1000366,Movie Title 366,2006,114,"Fantasy, Horror, Romance",8.8,Christopher Nolan,440795
+367,tt1000367,Movie Title 367,1972,159,Thriller,8.4,Steven Spielberg,1959495
+368,tt1000368,Movie Title 368,2009,145,"History, Romance, Drama",9.0,Quentin Tarantino,747229
+369,tt1000369,Movie Title 369,1998,172,"Animation, Adventure, Action",8.5,Martin Scorsese,1591908
+370,tt1000370,Movie Title 370,1979,147,"Thriller, Biography",7.7,Bong Joon Ho,1223314
+371,tt1000371,Movie Title 371,2021,154,"Horror, Animation, Romance",8.5,Steven Spielberg,1506329
+372,tt1000372,Movie Title 372,2003,137,"Western, Thriller, Animation",9.4,Christopher Nolan,1646496
+373,tt1000373,Movie Title 373,1981,178,"Western, Adventure",8.8,Christopher Nolan,1475309
+374,tt1000374,Movie Title 374,2008,116,"Biography, Drama, Romance",8.0,Christopher Nolan,327202
+375,tt1000375,Movie Title 375,1996,176,"Horror, Biography",8.1,Steven Spielberg,725444
+376,tt1000376,Movie Title 376,1986,116,"Sci-Fi, Crime, Horror",9.7,Greta Gerwig,134433
+377,tt1000377,Movie Title 377,1976,124,"Drama, Sci-Fi",7.7,Greta Gerwig,1922266
+378,tt1000378,Movie Title 378,2022,134,Romance,8.3,Greta Gerwig,1570338
+379,tt1000379,Movie Title 379,2014,118,"Romance, Sci-Fi",7.8,Hayao Miyazaki,63549
+380,tt1000380,Movie Title 380,2016,113,"Western, Sci-Fi",9.8,Hayao Miyazaki,1677362
+381,tt1000381,Movie Title 381,2002,151,"Thriller, Drama",8.9,Bong Joon Ho,1751319
+382,tt1000382,Movie Title 382,2023,123,"Adventure, Animation, Action",9.7,Steven Spielberg,1916635
+383,tt1000383,Movie Title 383,1990,114,History,8.5,Christopher Nolan,1015718
+384,tt1000384,Movie Title 384,2003,92,"Crime, Thriller, Animation",7.7,Hayao Miyazaki,678157
+385,tt1000385,Movie Title 385,2018,97,Sci-Fi,7.5,Martin Scorsese,1416644
+386,tt1000386,Movie Title 386,2011,138,"Adventure, Thriller",8.0,Martin Scorsese,584021
+387,tt1000387,Movie Title 387,2000,141,Horror,9.8,Martin Scorsese,1577427
+388,tt1000388,Movie Title 388,1991,177,"Horror, Animation, Action",7.9,Greta Gerwig,1597099
+389,tt1000389,Movie Title 389,1991,174,Fantasy,9.6,Greta Gerwig,475047
+390,tt1000390,Movie Title 390,2002,130,Fantasy,9.5,Martin Scorsese,323186
+391,tt1000391,Movie Title 391,1975,94,"Drama, History",8.7,Hayao Miyazaki,540926
+392,tt1000392,Movie Title 392,2023,173,"Drama, Adventure",9.1,Hayao Miyazaki,110601
+393,tt1000393,Movie Title 393,1990,160,"Thriller, Action",9.5,Christopher Nolan,1772429
+394,tt1000394,Movie Title 394,1981,98,"Drama, Action, Animation",7.8,Martin Scorsese,298398
+395,tt1000395,Movie Title 395,2022,93,Fantasy,9.6,Greta Gerwig,330095
+396,tt1000396,Movie Title 396,1985,124,"Animation, Sci-Fi",8.8,Quentin Tarantino,1758402
+397,tt1000397,Movie Title 397,1998,178,"Thriller, Fantasy, Biography",7.5,Greta Gerwig,746937
+398,tt1000398,Movie Title 398,2014,172,"Horror, Animation, Biography",9.6,Martin Scorsese,431715
+399,tt1000399,Movie Title 399,2017,170,"Romance, Adventure",7.5,Christopher Nolan,512030
+400,tt1000400,Movie Title 400,1988,147,"Sci-Fi, Fantasy",9.0,Martin Scorsese,391564
+401,tt1000401,Movie Title 401,1975,168,Sci-Fi,7.4,Steven Spielberg,1758585
+402,tt1000402,Movie Title 402,2019,101,"Fantasy, Crime, Romance",9.7,Christopher Nolan,563488
+403,tt1000403,Movie Title 403,2016,178,"Thriller, Adventure, Drama",8.3,Martin Scorsese,1369351
+404,tt1000404,Movie Title 404,1982,108,Thriller,9.3,Bong Joon Ho,1318196
+405,tt1000405,Movie Title 405,2007,158,"Thriller, Action, Western",8.1,Christopher Nolan,241957
+406,tt1000406,Movie Title 406,1981,137,"History, Sci-Fi",8.5,Hayao Miyazaki,1252553
+407,tt1000407,Movie Title 407,1994,126,"Fantasy, Sci-Fi, Horror",9.0,Bong Joon Ho,1135476
+408,tt1000408,Movie Title 408,1999,168,"Adventure, Fantasy",7.9,Bong Joon Ho,1756038
+409,tt1000409,Movie Title 409,2009,123,"Romance, Horror",8.2,Christopher Nolan,131115
+410,tt1000410,Movie Title 410,1986,141,Sci-Fi,7.2,Greta Gerwig,1814594
+411,tt1000411,Movie Title 411,1995,162,Animation,9.8,Steven Spielberg,653420
+412,tt1000412,Movie Title 412,1978,176,"Thriller, Animation, History",7.8,Greta Gerwig,1336761
+413,tt1000413,Movie Title 413,2008,125,"Biography, Fantasy, Adventure",7.9,Steven Spielberg,1667362
+414,tt1000414,Movie Title 414,2021,119,"History, Western, Romance",9.7,Bong Joon Ho,23681
+415,tt1000415,Movie Title 415,1976,107,"Animation, Drama, Biography",9.8,Greta Gerwig,526334
+416,tt1000416,Movie Title 416,1976,136,"Thriller, Drama",7.6,Martin Scorsese,1631267
+417,tt1000417,Movie Title 417,1989,108,"Fantasy, Animation, Western",8.1,Bong Joon Ho,1512530
+418,tt1000418,Movie Title 418,1999,138,"Adventure, Animation, Horror",7.6,Steven Spielberg,590858
+419,tt1000419,Movie Title 419,1983,120,"Sci-Fi, Thriller",9.8,Hayao Miyazaki,227420
+420,tt1000420,Movie Title 420,2015,140,"Crime, Adventure",9.7,Christopher Nolan,1291302
+421,tt1000421,Movie Title 421,1989,175,"Horror, Romance, Animation",7.4,Hayao Miyazaki,380867
+422,tt1000422,Movie Title 422,2004,131,"Action, Thriller, Horror",9.2,Martin Scorsese,1550037
+423,tt1000423,Movie Title 423,2023,174,"Drama, Horror, Animation",9.8,Martin Scorsese,1005544
+424,tt1000424,Movie Title 424,1979,171,"Action, Animation, Romance",8.3,Hayao Miyazaki,1591231
+425,tt1000425,Movie Title 425,1986,130,"Biography, History, Crime",9.7,Christopher Nolan,1228784
+426,tt1000426,Movie Title 426,1999,157,"Romance, Sci-Fi",9.9,Martin Scorsese,958259
+427,tt1000427,Movie Title 427,1976,132,History,9.0,Greta Gerwig,987201
+428,tt1000428,Movie Title 428,2023,155,"Biography, Romance",7.1,Steven Spielberg,1495518
+429,tt1000429,Movie Title 429,1977,130,"Western, Fantasy, Sci-Fi",9.4,Quentin Tarantino,1067187
+430,tt1000430,Movie Title 430,2010,131,"Animation, Biography",8.7,Hayao Miyazaki,50046
+431,tt1000431,Movie Title 431,2005,166,"Biography, Horror",8.4,Martin Scorsese,150972
+432,tt1000432,Movie Title 432,2019,132,Biography,8.0,Greta Gerwig,934539
+433,tt1000433,Movie Title 433,1971,165,Sci-Fi,9.4,Hayao Miyazaki,1862483
+434,tt1000434,Movie Title 434,1976,146,Animation,8.3,Martin Scorsese,558416
+435,tt1000435,Movie Title 435,1991,171,Animation,8.9,Steven Spielberg,1210763
+436,tt1000436,Movie Title 436,2018,114,"Horror, Crime, Biography",9.0,Martin Scorsese,1008299
+437,tt1000437,Movie Title 437,2002,94,"Adventure, Thriller, Western",8.4,Steven Spielberg,625226
+438,tt1000438,Movie Title 438,2018,149,Horror,7.6,Bong Joon Ho,897960
+439,tt1000439,Movie Title 439,1972,114,Horror,9.5,Quentin Tarantino,1739074
+440,tt1000440,Movie Title 440,2004,99,Drama,9.1,Greta Gerwig,1072116
+441,tt1000441,Movie Title 441,2000,162,Romance,9.8,Greta Gerwig,1546535
+442,tt1000442,Movie Title 442,1993,173,"History, Horror",8.9,Hayao Miyazaki,1738740
+443,tt1000443,Movie Title 443,2004,100,"Thriller, Action",9.0,Bong Joon Ho,326139
+444,tt1000444,Movie Title 444,1979,152,"Biography, Horror, Sci-Fi",9.4,Bong Joon Ho,1951603
+445,tt1000445,Movie Title 445,1990,90,History,9.7,Martin Scorsese,1046535
+446,tt1000446,Movie Title 446,2018,134,"Animation, Sci-Fi, History",9.5,Bong Joon Ho,1052576
+447,tt1000447,Movie Title 447,2020,154,Adventure,8.2,Hayao Miyazaki,923867
+448,tt1000448,Movie Title 448,2005,90,Adventure,8.2,Steven Spielberg,1143353
+449,tt1000449,Movie Title 449,1995,136,Romance,7.1,Christopher Nolan,1856677
+450,tt1000450,Movie Title 450,2012,179,"Thriller, Horror",9.8,Christopher Nolan,607989
+451,tt1000451,Movie Title 451,1990,150,Animation,9.7,Martin Scorsese,168319
+452,tt1000452,Movie Title 452,2001,178,Action,8.0,Hayao Miyazaki,1242540
+453,tt1000453,Movie Title 453,1996,162,"Crime, Horror, Romance",9.6,Bong Joon Ho,1857054
+454,tt1000454,Movie Title 454,1982,163,"Biography, Drama, Adventure",9.1,Hayao Miyazaki,1980045
+455,tt1000455,Movie Title 455,1982,139,"Thriller, Fantasy, Sci-Fi",7.4,Christopher Nolan,663070
+456,tt1000456,Movie Title 456,2006,159,"Biography, Horror",7.7,Martin Scorsese,1271939
+457,tt1000457,Movie Title 457,2020,174,"Crime, Biography",8.7,Martin Scorsese,1006149
+458,tt1000458,Movie Title 458,2019,155,"Crime, Horror",7.2,Martin Scorsese,1338558
+459,tt1000459,Movie Title 459,1975,152,"History, Animation",9.3,Martin Scorsese,1630972
+460,tt1000460,Movie Title 460,2018,128,"Horror, History, Thriller",9.4,Christopher Nolan,1952168
+461,tt1000461,Movie Title 461,2021,109,"Thriller, Crime, Animation",9.8,Christopher Nolan,1725943
+462,tt1000462,Movie Title 462,2001,147,"Biography, History",8.0,Martin Scorsese,1275396
+463,tt1000463,Movie Title 463,2013,111,"Sci-Fi, Thriller",7.9,Bong Joon Ho,808276
+464,tt1000464,Movie Title 464,1974,153,"Adventure, Animation, History",7.1,Greta Gerwig,532392
+465,tt1000465,Movie Title 465,1990,114,Animation,7.3,Quentin Tarantino,210959
+466,tt1000466,Movie Title 466,2008,179,"Animation, Drama",8.1,Quentin Tarantino,561853
+467,tt1000467,Movie Title 467,1987,142,"Sci-Fi, History, Horror",8.2,Martin Scorsese,1937639
+468,tt1000468,Movie Title 468,2019,142,"Sci-Fi, History, Action",8.1,Christopher Nolan,516445
+469,tt1000469,Movie Title 469,2021,133,"History, Romance, Fantasy",8.4,Bong Joon Ho,308129
+470,tt1000470,Movie Title 470,1973,128,"Action, Adventure, Drama",9.1,Martin Scorsese,282764
+471,tt1000471,Movie Title 471,1995,145,"Horror, Action",9.0,Greta Gerwig,967051
+472,tt1000472,Movie Title 472,1981,95,Romance,7.8,Christopher Nolan,700269
+473,tt1000473,Movie Title 473,1970,137,"Action, Horror, Crime",7.2,Martin Scorsese,1639420
+474,tt1000474,Movie Title 474,1980,97,Western,8.1,Martin Scorsese,501535
+475,tt1000475,Movie Title 475,2017,114,"Crime, Biography, Animation",8.4,Christopher Nolan,677896
+476,tt1000476,Movie Title 476,1973,154,"History, Horror, Sci-Fi",9.1,Steven Spielberg,1869376
+477,tt1000477,Movie Title 477,1989,179,"Animation, Sci-Fi, Romance",9.5,Steven Spielberg,1346226
+478,tt1000478,Movie Title 478,2003,114,"Thriller, Biography, Adventure",7.6,Quentin Tarantino,1606487
+479,tt1000479,Movie Title 479,2014,116,"Western, Sci-Fi, Crime",8.8,Quentin Tarantino,1368336
+480,tt1000480,Movie Title 480,1982,104,"Biography, Horror",7.9,Steven Spielberg,517202
+481,tt1000481,Movie Title 481,2004,119,"Romance, Sci-Fi, Adventure",9.6,Hayao Miyazaki,1113387
+482,tt1000482,Movie Title 482,1982,123,Action,8.3,Christopher Nolan,1373334
+483,tt1000483,Movie Title 483,2012,105,Adventure,7.8,Martin Scorsese,523086
+484,tt1000484,Movie Title 484,1992,177,Fantasy,9.2,Steven Spielberg,1306165
+485,tt1000485,Movie Title 485,2003,128,"Romance, Western, Sci-Fi",8.5,Hayao Miyazaki,137393
+486,tt1000486,Movie Title 486,1984,123,Adventure,8.0,Steven Spielberg,1420423
+487,tt1000487,Movie Title 487,2022,166,"Thriller, Action",7.7,Hayao Miyazaki,232128
+488,tt1000488,Movie Title 488,2016,179,Animation,7.9,Christopher Nolan,1321354
+489,tt1000489,Movie Title 489,2004,170,"Drama, History",9.4,Quentin Tarantino,1907635
+490,tt1000490,Movie Title 490,1982,165,"History, Adventure, Drama",7.8,Hayao Miyazaki,946299
+491,tt1000491,Movie Title 491,2014,97,"Animation, Biography",7.7,Steven Spielberg,1212204
+492,tt1000492,Movie Title 492,1991,106,Drama,9.2,Bong Joon Ho,599349
+493,tt1000493,Movie Title 493,1986,161,"Romance, Fantasy",8.1,Christopher Nolan,1381917
+494,tt1000494,Movie Title 494,2011,138,"Thriller, Action, Horror",7.9,Quentin Tarantino,645867
+495,tt1000495,Movie Title 495,2009,149,"Animation, Thriller",8.9,Greta Gerwig,839316
+496,tt1000496,Movie Title 496,2014,137,"History, Sci-Fi",7.3,Martin Scorsese,865632
+497,tt1000497,Movie Title 497,2002,176,"Adventure, Romance",9.8,Hayao Miyazaki,509986
+498,tt1000498,Movie Title 498,1990,123,"Action, Animation",9.4,Greta Gerwig,441510
+499,tt1000499,Movie Title 499,1978,152,"Crime, Thriller, Western",9.3,Greta Gerwig,1476925
+500,tt1000500,Movie Title 500,1985,145,Horror,9.8,Christopher Nolan,1684221
+501,tt1000501,Movie Title 501,1978,140,"Crime, Fantasy, Western",7.5,Quentin Tarantino,1967494
+502,tt1000502,Movie Title 502,2010,144,Horror,8.3,Christopher Nolan,1490420
+503,tt1000503,Movie Title 503,1973,100,"Action, Sci-Fi",8.3,Martin Scorsese,1756968
+504,tt1000504,Movie Title 504,1988,90,"Western, Horror",7.6,Martin Scorsese,1020222
+505,tt1000505,Movie Title 505,2003,136,Horror,7.5,Christopher Nolan,835611
+506,tt1000506,Movie Title 506,1984,157,Adventure,9.6,Greta Gerwig,876624
+507,tt1000507,Movie Title 507,1980,144,Horror,9.2,Steven Spielberg,76556
+508,tt1000508,Movie Title 508,1979,151,History,8.5,Steven Spielberg,226214
+509,tt1000509,Movie Title 509,1992,128,"Fantasy, Romance, Horror",7.8,Martin Scorsese,1983811
+510,tt1000510,Movie Title 510,2008,155,"Fantasy, History, Romance",7.9,Steven Spielberg,677329
+511,tt1000511,Movie Title 511,1982,106,"Thriller, Sci-Fi",9.4,Steven Spielberg,1655533
+512,tt1000512,Movie Title 512,1988,162,Horror,9.0,Christopher Nolan,1862394
+513,tt1000513,Movie Title 513,2015,167,Animation,9.5,Steven Spielberg,108397
+514,tt1000514,Movie Title 514,1999,125,"Romance, Animation, Action",8.4,Bong Joon Ho,1065699
+515,tt1000515,Movie Title 515,1988,152,"Action, Horror",8.2,Bong Joon Ho,938574
+516,tt1000516,Movie Title 516,2020,96,Action,8.1,Greta Gerwig,1100240
+517,tt1000517,Movie Title 517,1977,95,"History, Action",8.7,Steven Spielberg,1226904
+518,tt1000518,Movie Title 518,1973,98,"Western, Fantasy",9.9,Hayao Miyazaki,1178065
+519,tt1000519,Movie Title 519,2003,141,"Romance, Sci-Fi",7.4,Hayao Miyazaki,1778048
+520,tt1000520,Movie Title 520,1984,109,"Animation, Action",7.5,Martin Scorsese,1817481
+521,tt1000521,Movie Title 521,1992,154,Thriller,9.0,Martin Scorsese,1493378
+522,tt1000522,Movie Title 522,1987,139,"Horror, History",9.6,Greta Gerwig,1467253
+523,tt1000523,Movie Title 523,1994,109,"Animation, Drama, Sci-Fi",8.0,Hayao Miyazaki,317698
+524,tt1000524,Movie Title 524,1997,123,"Action, Crime",8.3,Christopher Nolan,606160
+525,tt1000525,Movie Title 525,2002,105,"Biography, Fantasy",9.2,Bong Joon Ho,1348374
+526,tt1000526,Movie Title 526,1980,94,Drama,8.1,Steven Spielberg,1352414
+527,tt1000527,Movie Title 527,1987,91,Fantasy,9.0,Greta Gerwig,456472
+528,tt1000528,Movie Title 528,1977,131,"Animation, Thriller",8.4,Hayao Miyazaki,589948
+529,tt1000529,Movie Title 529,2015,162,"Crime, Horror, Animation",9.0,Bong Joon Ho,1596577
+530,tt1000530,Movie Title 530,2009,95,History,9.8,Christopher Nolan,1142306
+531,tt1000531,Movie Title 531,2014,170,"Western, Sci-Fi, Crime",7.6,Greta Gerwig,238074
+532,tt1000532,Movie Title 532,1970,134,"Drama, Adventure",7.0,Christopher Nolan,1180138
+533,tt1000533,Movie Title 533,1995,91,"History, Thriller",8.9,Martin Scorsese,251859
+534,tt1000534,Movie Title 534,2001,145,Animation,7.0,Greta Gerwig,710535
+535,tt1000535,Movie Title 535,2012,94,Fantasy,9.1,Steven Spielberg,1726717
+536,tt1000536,Movie Title 536,1981,154,"Western, Fantasy, Thriller",8.9,Steven Spielberg,880560
+537,tt1000537,Movie Title 537,2000,124,"Adventure, Thriller",9.0,Greta Gerwig,1613428
+538,tt1000538,Movie Title 538,2013,154,"Drama, Adventure",7.4,Steven Spielberg,352379
+539,tt1000539,Movie Title 539,2017,121,"Sci-Fi, History",8.3,Quentin Tarantino,1010968
+540,tt1000540,Movie Title 540,2003,109,"Adventure, Romance, Sci-Fi",8.2,Martin Scorsese,1877495
+541,tt1000541,Movie Title 541,2019,129,Horror,7.4,Steven Spielberg,1579145
+542,tt1000542,Movie Title 542,1984,123,Romance,7.6,Martin Scorsese,359282
+543,tt1000543,Movie Title 543,1975,133,"Biography, Animation, Fantasy",9.6,Hayao Miyazaki,1876038
+544,tt1000544,Movie Title 544,1987,131,"Sci-Fi, Romance, Western",9.2,Steven Spielberg,1201220
+545,tt1000545,Movie Title 545,2014,155,"Crime, Biography",9.2,Christopher Nolan,1541591
+546,tt1000546,Movie Title 546,1983,116,"Western, Crime, Fantasy",8.9,Greta Gerwig,152401
+547,tt1000547,Movie Title 547,1994,102,"Thriller, Adventure, Fantasy",9.1,Greta Gerwig,624534
+548,tt1000548,Movie Title 548,1991,111,"History, Romance, Drama",8.9,Bong Joon Ho,1248403
+549,tt1000549,Movie Title 549,1994,176,Horror,7.3,Steven Spielberg,752144
+550,tt1000550,Movie Title 550,2003,145,Crime,8.3,Christopher Nolan,1533696
+551,tt1000551,Movie Title 551,1992,136,"Fantasy, Romance, Crime",9.8,Quentin Tarantino,855196
+552,tt1000552,Movie Title 552,2008,157,Thriller,9.1,Quentin Tarantino,352399
+553,tt1000553,Movie Title 553,1972,103,"Adventure, History, Romance",7.6,Christopher Nolan,127848
+554,tt1000554,Movie Title 554,2013,115,"Adventure, Drama, Crime",7.7,Christopher Nolan,544742
+555,tt1000555,Movie Title 555,2014,97,Fantasy,9.3,Hayao Miyazaki,330002
+556,tt1000556,Movie Title 556,2009,112,Crime,8.1,Christopher Nolan,1941264
+557,tt1000557,Movie Title 557,2005,104,Fantasy,7.1,Quentin Tarantino,454428
+558,tt1000558,Movie Title 558,1972,167,Thriller,7.8,Quentin Tarantino,404196
+559,tt1000559,Movie Title 559,1982,176,"Adventure, Fantasy, Animation",7.0,Hayao Miyazaki,889300
+560,tt1000560,Movie Title 560,2012,122,"History, Drama",7.2,Greta Gerwig,1063805
+561,tt1000561,Movie Title 561,1984,105,"Romance, Biography",7.4,Quentin Tarantino,394171
+562,tt1000562,Movie Title 562,2020,119,"History, Romance",7.2,Martin Scorsese,874026
+563,tt1000563,Movie Title 563,2006,163,Horror,9.9,Bong Joon Ho,1375088
+564,tt1000564,Movie Title 564,1997,103,"Thriller, Western, Fantasy",8.7,Christopher Nolan,1688581
+565,tt1000565,Movie Title 565,1970,116,"Fantasy, Romance, Crime",9.7,Christopher Nolan,1861190
+566,tt1000566,Movie Title 566,1991,161,"Horror, Adventure, Animation",9.1,Greta Gerwig,1959623
+567,tt1000567,Movie Title 567,1983,136,Action,8.7,Quentin Tarantino,747181
+568,tt1000568,Movie Title 568,1995,108,"Action, Animation, History",7.8,Hayao Miyazaki,1776011
+569,tt1000569,Movie Title 569,1997,147,Adventure,9.7,Quentin Tarantino,1921003
+570,tt1000570,Movie Title 570,1984,143,"Sci-Fi, Action",8.2,Bong Joon Ho,88953
+571,tt1000571,Movie Title 571,1978,150,Animation,8.4,Christopher Nolan,392479
+572,tt1000572,Movie Title 572,2023,106,"Drama, Crime, Horror",7.1,Christopher Nolan,264636
+573,tt1000573,Movie Title 573,1993,127,"Western, Drama, Crime",9.6,Greta Gerwig,1198119
+574,tt1000574,Movie Title 574,1983,174,Fantasy,8.0,Hayao Miyazaki,1784839
+575,tt1000575,Movie Title 575,1983,142,"Animation, Fantasy",7.3,Martin Scorsese,987412
+576,tt1000576,Movie Title 576,1978,163,Horror,8.3,Steven Spielberg,143696
+577,tt1000577,Movie Title 577,1976,142,Action,7.6,Hayao Miyazaki,1466604
+578,tt1000578,Movie Title 578,1977,127,"History, Western, Action",9.0,Quentin Tarantino,1390282
+579,tt1000579,Movie Title 579,1998,106,"Western, Biography",9.5,Steven Spielberg,707618
+580,tt1000580,Movie Title 580,1990,95,"Fantasy, Adventure",8.6,Steven Spielberg,1783005
+581,tt1000581,Movie Title 581,2007,118,"Crime, Sci-Fi",9.6,Hayao Miyazaki,1838300
+582,tt1000582,Movie Title 582,2021,180,History,9.5,Christopher Nolan,1123017
+583,tt1000583,Movie Title 583,2012,169,Romance,8.0,Steven Spielberg,1250347
+584,tt1000584,Movie Title 584,1989,152,"Thriller, Romance",9.0,Christopher Nolan,1123444
+585,tt1000585,Movie Title 585,2021,174,Action,7.8,Steven Spielberg,1197871
+586,tt1000586,Movie Title 586,2003,140,"Action, Romance, Drama",9.1,Christopher Nolan,286906
+587,tt1000587,Movie Title 587,1985,93,Thriller,8.0,Christopher Nolan,918107
+588,tt1000588,Movie Title 588,2011,95,Drama,8.0,Bong Joon Ho,320126
+589,tt1000589,Movie Title 589,1986,173,"Action, Horror, Crime",9.0,Bong Joon Ho,279511
+590,tt1000590,Movie Title 590,1998,166,Western,7.9,Greta Gerwig,1168504
+591,tt1000591,Movie Title 591,1995,133,Animation,8.4,Greta Gerwig,1129368
+592,tt1000592,Movie Title 592,2022,153,Sci-Fi,9.8,Martin Scorsese,1705305
+593,tt1000593,Movie Title 593,1974,165,Adventure,9.2,Steven Spielberg,1474241
+594,tt1000594,Movie Title 594,1986,91,"Fantasy, Romance, Adventure",9.8,Bong Joon Ho,1528675
+595,tt1000595,Movie Title 595,2004,114,Adventure,8.8,Steven Spielberg,1153863
+596,tt1000596,Movie Title 596,1978,119,Sci-Fi,8.0,Greta Gerwig,123107
+597,tt1000597,Movie Title 597,2016,167,"Action, Biography, Drama",8.3,Bong Joon Ho,1345309
+598,tt1000598,Movie Title 598,2011,155,"Fantasy, Action, Drama",8.9,Martin Scorsese,1974005
+599,tt1000599,Movie Title 599,2005,131,Horror,7.4,Hayao Miyazaki,1851404
+600,tt1000600,Movie Title 600,2012,149,"Crime, Fantasy, Animation",9.2,Hayao Miyazaki,409032
+601,tt1000601,Movie Title 601,2001,152,"Sci-Fi, Animation, Crime",9.5,Hayao Miyazaki,574481
+602,tt1000602,Movie Title 602,2004,152,Fantasy,9.4,Greta Gerwig,673000
+603,tt1000603,Movie Title 603,2004,163,Western,8.4,Martin Scorsese,1421370
+604,tt1000604,Movie Title 604,1997,142,"Adventure, Biography, Crime",8.1,Martin Scorsese,478744
+605,tt1000605,Movie Title 605,1977,108,"Fantasy, Action",8.2,Steven Spielberg,1348511
+606,tt1000606,Movie Title 606,2010,166,"Crime, Drama",7.3,Hayao Miyazaki,1067824
+607,tt1000607,Movie Title 607,1981,146,"Action, Thriller",7.5,Steven Spielberg,1455332
+608,tt1000608,Movie Title 608,2023,126,Western,7.7,Bong Joon Ho,1235494
+609,tt1000609,Movie Title 609,2020,130,"Biography, Action, Romance",7.5,Steven Spielberg,347331
+610,tt1000610,Movie Title 610,2009,144,"Horror, Crime",7.8,Greta Gerwig,67219
+611,tt1000611,Movie Title 611,2008,97,Thriller,7.1,Martin Scorsese,133880
+612,tt1000612,Movie Title 612,2021,113,"Thriller, Western",8.0,Steven Spielberg,437948
+613,tt1000613,Movie Title 613,2012,173,"Drama, History, Thriller",9.4,Greta Gerwig,277428
+614,tt1000614,Movie Title 614,2012,155,Romance,7.6,Martin Scorsese,20431
+615,tt1000615,Movie Title 615,2001,123,"Sci-Fi, Drama",8.0,Hayao Miyazaki,856515
+616,tt1000616,Movie Title 616,2010,117,Adventure,8.0,Martin Scorsese,1632946
+617,tt1000617,Movie Title 617,1997,165,"Fantasy, Romance",7.2,Bong Joon Ho,349896
+618,tt1000618,Movie Title 618,2018,120,"Animation, Sci-Fi, Romance",9.7,Christopher Nolan,1696336
+619,tt1000619,Movie Title 619,2019,158,"Adventure, Animation, History",9.0,Quentin Tarantino,1050197
+620,tt1000620,Movie Title 620,1981,100,"Romance, Crime",8.5,Christopher Nolan,1926921
+621,tt1000621,Movie Title 621,1992,170,Drama,8.2,Hayao Miyazaki,915614
+622,tt1000622,Movie Title 622,2019,132,"Crime, Romance, Drama",9.4,Hayao Miyazaki,1804457
+623,tt1000623,Movie Title 623,1992,110,"Adventure, Horror, Biography",9.7,Martin Scorsese,1770850
+624,tt1000624,Movie Title 624,1992,131,Romance,9.4,Greta Gerwig,719319
+625,tt1000625,Movie Title 625,1973,141,"Horror, History",7.2,Steven Spielberg,1761051
+626,tt1000626,Movie Title 626,1977,152,Fantasy,9.2,Martin Scorsese,1576915
+627,tt1000627,Movie Title 627,1983,102,"History, Romance",7.6,Martin Scorsese,1950688
+628,tt1000628,Movie Title 628,1974,96,Thriller,9.3,Quentin Tarantino,1180385
+629,tt1000629,Movie Title 629,1994,91,"Drama, Western, Animation",7.4,Quentin Tarantino,901291
+630,tt1000630,Movie Title 630,1978,113,"Sci-Fi, Biography",9.5,Greta Gerwig,1807825
+631,tt1000631,Movie Title 631,1991,110,"Thriller, History",9.0,Bong Joon Ho,1920511
+632,tt1000632,Movie Title 632,2010,93,Adventure,8.2,Steven Spielberg,688320
+633,tt1000633,Movie Title 633,2011,90,"Romance, Adventure",9.1,Martin Scorsese,1903409
+634,tt1000634,Movie Title 634,1980,159,"Romance, Western, History",8.2,Bong Joon Ho,13455
+635,tt1000635,Movie Title 635,1986,166,"Western, Adventure, Romance",8.8,Steven Spielberg,350238
+636,tt1000636,Movie Title 636,1990,111,"Thriller, Animation, History",8.1,Bong Joon Ho,836856
+637,tt1000637,Movie Title 637,2014,95,Horror,9.5,Greta Gerwig,1388999
+638,tt1000638,Movie Title 638,1994,158,"Drama, Adventure",8.9,Hayao Miyazaki,431875
+639,tt1000639,Movie Title 639,2019,92,"Animation, Drama",8.2,Steven Spielberg,182195
+640,tt1000640,Movie Title 640,1982,114,"Drama, Crime",7.2,Bong Joon Ho,1447613
+641,tt1000641,Movie Title 641,1999,146,Horror,8.8,Christopher Nolan,1345684
+642,tt1000642,Movie Title 642,1988,105,Biography,8.5,Bong Joon Ho,1522782
+643,tt1000643,Movie Title 643,1999,97,"Western, Fantasy",8.6,Greta Gerwig,1850648
+644,tt1000644,Movie Title 644,2015,178,"Adventure, Action, Crime",9.7,Christopher Nolan,1173953
+645,tt1000645,Movie Title 645,2019,148,"Sci-Fi, Horror, Romance",7.3,Martin Scorsese,1330294
+646,tt1000646,Movie Title 646,2016,119,Western,8.0,Quentin Tarantino,454610
+647,tt1000647,Movie Title 647,2000,135,Western,7.8,Bong Joon Ho,1481523
+648,tt1000648,Movie Title 648,1987,140,"Sci-Fi, Adventure",7.2,Quentin Tarantino,1096989
+649,tt1000649,Movie Title 649,1973,177,"Drama, Biography",9.4,Christopher Nolan,801751
+650,tt1000650,Movie Title 650,1970,180,"Western, Thriller, Drama",7.5,Bong Joon Ho,1125803
+651,tt1000651,Movie Title 651,1999,103,"Western, Adventure",9.7,Martin Scorsese,124229
+652,tt1000652,Movie Title 652,1999,157,"Horror, Drama, Sci-Fi",9.1,Greta Gerwig,471405
+653,tt1000653,Movie Title 653,1976,124,Biography,8.7,Greta Gerwig,526974
+654,tt1000654,Movie Title 654,2017,97,"Horror, Thriller",9.4,Hayao Miyazaki,1163416
+655,tt1000655,Movie Title 655,2012,110,"Crime, Animation",7.4,Bong Joon Ho,805067
+656,tt1000656,Movie Title 656,1990,90,"Romance, Adventure",7.9,Hayao Miyazaki,338405
+657,tt1000657,Movie Title 657,2016,132,"Fantasy, Animation, Biography",7.2,Greta Gerwig,1746381
+658,tt1000658,Movie Title 658,1991,124,"Western, Drama",9.8,Martin Scorsese,1778941
+659,tt1000659,Movie Title 659,1984,120,"Biography, Action",7.5,Christopher Nolan,1254926
+660,tt1000660,Movie Title 660,1989,124,"Western, Horror",9.6,Greta Gerwig,534571
+661,tt1000661,Movie Title 661,1985,143,"Sci-Fi, Thriller",7.5,Martin Scorsese,1793413
+662,tt1000662,Movie Title 662,1993,156,Biography,9.4,Bong Joon Ho,1488915
+663,tt1000663,Movie Title 663,2015,174,Biography,9.6,Hayao Miyazaki,303428
+664,tt1000664,Movie Title 664,1996,108,"Western, Thriller, Adventure",9.5,Christopher Nolan,992967
+665,tt1000665,Movie Title 665,1997,119,"Crime, Adventure",8.0,Bong Joon Ho,621530
+666,tt1000666,Movie Title 666,2021,109,"Biography, Crime, Western",9.4,Bong Joon Ho,1996070
+667,tt1000667,Movie Title 667,1976,160,"Sci-Fi, Horror, Biography",8.4,Christopher Nolan,1556071
+668,tt1000668,Movie Title 668,1973,103,"Crime, Adventure, Fantasy",8.2,Christopher Nolan,915589
+669,tt1000669,Movie Title 669,2020,135,"Western, Adventure",9.7,Steven Spielberg,1321930
+670,tt1000670,Movie Title 670,2020,119,Animation,9.7,Martin Scorsese,529554
+671,tt1000671,Movie Title 671,2008,160,"History, Sci-Fi",7.4,Greta Gerwig,225938
+672,tt1000672,Movie Title 672,2012,127,History,8.1,Hayao Miyazaki,1816294
+673,tt1000673,Movie Title 673,1975,120,Western,8.9,Quentin Tarantino,970465
+674,tt1000674,Movie Title 674,2008,176,"Biography, Western",9.1,Martin Scorsese,1869058
+675,tt1000675,Movie Title 675,2019,127,"Action, Fantasy",7.2,Martin Scorsese,810203
+676,tt1000676,Movie Title 676,2012,163,Thriller,7.7,Quentin Tarantino,345837
+677,tt1000677,Movie Title 677,1997,118,Sci-Fi,7.1,Greta Gerwig,1608984
+678,tt1000678,Movie Title 678,1998,127,"Crime, Drama",7.1,Hayao Miyazaki,1061594
+679,tt1000679,Movie Title 679,2001,142,"Thriller, Romance, Crime",8.3,Christopher Nolan,168539
+680,tt1000680,Movie Title 680,1992,125,"Horror, Adventure",9.0,Christopher Nolan,1847276
+681,tt1000681,Movie Title 681,1989,90,"Animation, Adventure, Horror",7.4,Greta Gerwig,1898714
+682,tt1000682,Movie Title 682,2008,109,"Romance, Animation, Biography",7.3,Greta Gerwig,1353706
+683,tt1000683,Movie Title 683,1983,92,"Fantasy, Thriller, Crime",8.1,Hayao Miyazaki,956712
+684,tt1000684,Movie Title 684,2000,143,Action,7.8,Quentin Tarantino,831897
+685,tt1000685,Movie Title 685,1972,114,"Horror, Animation, History",7.6,Bong Joon Ho,417600
+686,tt1000686,Movie Title 686,1989,159,"Animation, Crime, Action",8.2,Martin Scorsese,461074
+687,tt1000687,Movie Title 687,2003,160,"Biography, Animation",7.9,Martin Scorsese,241375
+688,tt1000688,Movie Title 688,1980,105,Crime,7.1,Hayao Miyazaki,250134
+689,tt1000689,Movie Title 689,2018,128,Western,7.2,Quentin Tarantino,1910703
+690,tt1000690,Movie Title 690,2003,144,"Fantasy, Horror",9.7,Steven Spielberg,1815971
+691,tt1000691,Movie Title 691,2015,127,Biography,7.9,Hayao Miyazaki,1991510
+692,tt1000692,Movie Title 692,2004,156,Sci-Fi,8.2,Christopher Nolan,1508981
+693,tt1000693,Movie Title 693,2001,143,"Fantasy, Thriller, History",9.7,Martin Scorsese,1798064
+694,tt1000694,Movie Title 694,1997,173,Sci-Fi,7.5,Quentin Tarantino,328327
+695,tt1000695,Movie Title 695,1974,148,History,8.9,Hayao Miyazaki,1125861
+696,tt1000696,Movie Title 696,1999,96,"Horror, Animation, Fantasy",8.3,Bong Joon Ho,832208
+697,tt1000697,Movie Title 697,2000,129,"Crime, Animation",7.6,Quentin Tarantino,1525921
+698,tt1000698,Movie Title 698,1996,142,Drama,9.7,Greta Gerwig,1090228
+699,tt1000699,Movie Title 699,2006,98,"Animation, Sci-Fi",7.4,Quentin Tarantino,100479
+700,tt1000700,Movie Title 700,1987,108,"Western, Animation",7.6,Christopher Nolan,1833946
+701,tt1000701,Movie Title 701,2021,167,"Western, Crime",7.7,Greta Gerwig,1187838
+702,tt1000702,Movie Title 702,2013,125,"Western, Thriller, Adventure",9.3,Christopher Nolan,690680
+703,tt1000703,Movie Title 703,1994,120,"Romance, Animation",9.8,Greta Gerwig,503194
+704,tt1000704,Movie Title 704,2013,161,Romance,7.6,Quentin Tarantino,1622352
+705,tt1000705,Movie Title 705,2006,121,Fantasy,9.0,Martin Scorsese,1389195
+706,tt1000706,Movie Title 706,1980,125,"History, Horror, Crime",7.3,Bong Joon Ho,388372
+707,tt1000707,Movie Title 707,2010,167,Horror,8.1,Greta Gerwig,1418454
+708,tt1000708,Movie Title 708,2001,108,Romance,8.2,Hayao Miyazaki,179509
+709,tt1000709,Movie Title 709,2007,158,Drama,7.6,Martin Scorsese,916473
+710,tt1000710,Movie Title 710,1971,148,Western,7.1,Steven Spielberg,715191
+711,tt1000711,Movie Title 711,1995,92,Horror,9.5,Hayao Miyazaki,505128
+712,tt1000712,Movie Title 712,1994,93,"Sci-Fi, Action, History",9.8,Greta Gerwig,649805
+713,tt1000713,Movie Title 713,1991,136,Horror,9.5,Martin Scorsese,241954
+714,tt1000714,Movie Title 714,1990,104,"Drama, Biography",9.3,Christopher Nolan,1720673
+715,tt1000715,Movie Title 715,2007,172,"Animation, History",7.7,Bong Joon Ho,1771098
+716,tt1000716,Movie Title 716,1979,124,History,8.5,Martin Scorsese,1292701
+717,tt1000717,Movie Title 717,2013,105,"History, Biography",7.4,Bong Joon Ho,1130849
+718,tt1000718,Movie Title 718,1971,116,"Western, Sci-Fi",8.6,Steven Spielberg,1365447
+719,tt1000719,Movie Title 719,2023,176,"Biography, Sci-Fi",9.8,Christopher Nolan,593444
+720,tt1000720,Movie Title 720,2006,100,"Action, Horror",9.4,Martin Scorsese,1574673
+721,tt1000721,Movie Title 721,1996,138,Animation,8.4,Quentin Tarantino,709836
+722,tt1000722,Movie Title 722,2005,111,Biography,9.6,Steven Spielberg,1588527
+723,tt1000723,Movie Title 723,2023,111,Animation,8.7,Bong Joon Ho,1284486
+724,tt1000724,Movie Title 724,2000,96,Romance,9.5,Steven Spielberg,1405871
+725,tt1000725,Movie Title 725,1974,166,"History, Biography, Sci-Fi",8.1,Christopher Nolan,1274469
+726,tt1000726,Movie Title 726,2012,178,"Horror, Thriller, Animation",7.8,Bong Joon Ho,1280488
+727,tt1000727,Movie Title 727,1998,177,"Adventure, Drama",7.5,Quentin Tarantino,130064
+728,tt1000728,Movie Title 728,2023,179,"Drama, Western",7.9,Hayao Miyazaki,953916
+729,tt1000729,Movie Title 729,2016,136,"Horror, Fantasy",9.4,Martin Scorsese,153463
+730,tt1000730,Movie Title 730,1978,128,"History, Horror, Drama",7.2,Christopher Nolan,445025
+731,tt1000731,Movie Title 731,2022,157,"Adventure, Drama, Romance",7.2,Bong Joon Ho,644314
+732,tt1000732,Movie Title 732,2014,130,"Action, Western",8.5,Bong Joon Ho,301532
+733,tt1000733,Movie Title 733,1994,99,Fantasy,9.0,Christopher Nolan,1342288
+734,tt1000734,Movie Title 734,2005,163,Action,7.7,Martin Scorsese,1517513
+735,tt1000735,Movie Title 735,2020,176,"Romance, Fantasy, Action",8.1,Christopher Nolan,1923209
+736,tt1000736,Movie Title 736,1977,155,Drama,9.0,Steven Spielberg,745103
+737,tt1000737,Movie Title 737,2023,90,"Romance, Horror",9.5,Greta Gerwig,517207
+738,tt1000738,Movie Title 738,2007,165,"Horror, Drama, Fantasy",8.8,Martin Scorsese,271435
+739,tt1000739,Movie Title 739,2017,134,"Fantasy, Drama, Sci-Fi",7.8,Christopher Nolan,639004
+740,tt1000740,Movie Title 740,1983,117,"Thriller, Action",7.3,Bong Joon Ho,1812286
+741,tt1000741,Movie Title 741,1970,151,History,8.1,Martin Scorsese,1956797
+742,tt1000742,Movie Title 742,1977,103,Horror,8.3,Hayao Miyazaki,478007
+743,tt1000743,Movie Title 743,1998,132,Biography,8.2,Hayao Miyazaki,814913
+744,tt1000744,Movie Title 744,1986,114,Action,7.5,Hayao Miyazaki,1776809
+745,tt1000745,Movie Title 745,2000,143,Animation,9.3,Steven Spielberg,200982
+746,tt1000746,Movie Title 746,1970,137,"Animation, Sci-Fi, Action",9.5,Quentin Tarantino,1841716
+747,tt1000747,Movie Title 747,1986,122,Western,7.8,Quentin Tarantino,1209548
+748,tt1000748,Movie Title 748,2017,138,Animation,8.8,Bong Joon Ho,607760
+749,tt1000749,Movie Title 749,1985,134,Western,9.7,Quentin Tarantino,376966
+750,tt1000750,Movie Title 750,1978,101,"History, Crime, Adventure",8.6,Quentin Tarantino,1003178
+751,tt1000751,Movie Title 751,2002,133,"Biography, History",9.4,Greta Gerwig,1929905
+752,tt1000752,Movie Title 752,1975,126,"History, Sci-Fi",9.2,Quentin Tarantino,1365021
+753,tt1000753,Movie Title 753,1975,176,"Romance, Thriller",8.4,Martin Scorsese,1591176
+754,tt1000754,Movie Title 754,2023,163,"Drama, Biography, Animation",9.1,Hayao Miyazaki,319750
+755,tt1000755,Movie Title 755,1990,165,"Horror, Drama",9.1,Martin Scorsese,1342163
+756,tt1000756,Movie Title 756,1999,92,"Sci-Fi, Adventure",9.5,Bong Joon Ho,1409697
+757,tt1000757,Movie Title 757,2005,107,Fantasy,8.4,Greta Gerwig,845211
+758,tt1000758,Movie Title 758,1973,131,"Horror, Thriller",8.3,Quentin Tarantino,1914473
+759,tt1000759,Movie Title 759,2001,127,"Thriller, Animation, Sci-Fi",7.5,Hayao Miyazaki,52291
+760,tt1000760,Movie Title 760,2002,143,"Biography, Crime",9.1,Bong Joon Ho,1324460
+761,tt1000761,Movie Title 761,1998,146,"Adventure, Romance, Horror",9.6,Steven Spielberg,1974332
+762,tt1000762,Movie Title 762,2010,146,"Fantasy, History, Horror",9.6,Steven Spielberg,1550867
+763,tt1000763,Movie Title 763,1991,160,"Horror, Romance, Crime",9.5,Hayao Miyazaki,1756866
+764,tt1000764,Movie Title 764,2015,115,Drama,7.2,Quentin Tarantino,1933862
+765,tt1000765,Movie Title 765,1982,96,"Horror, Sci-Fi, Drama",7.1,Greta Gerwig,1726898
+766,tt1000766,Movie Title 766,1987,113,Adventure,9.3,Steven Spielberg,1280070
+767,tt1000767,Movie Title 767,2012,126,Sci-Fi,7.8,Hayao Miyazaki,947241
+768,tt1000768,Movie Title 768,2020,98,"Thriller, Action, Horror",8.1,Greta Gerwig,1570054
+769,tt1000769,Movie Title 769,2019,124,"Horror, Biography",8.2,Christopher Nolan,1109929
+770,tt1000770,Movie Title 770,2008,92,"Drama, Adventure",7.9,Hayao Miyazaki,105327
+771,tt1000771,Movie Title 771,1990,124,"Horror, Action, Western",7.6,Steven Spielberg,982207
+772,tt1000772,Movie Title 772,2004,151,"Crime, Romance",7.7,Martin Scorsese,1904188
+773,tt1000773,Movie Title 773,1995,156,"Crime, Western, Biography",9.5,Martin Scorsese,439802
+774,tt1000774,Movie Title 774,2019,152,"Romance, Adventure",8.3,Martin Scorsese,39637
+775,tt1000775,Movie Title 775,2015,175,Sci-Fi,7.2,Martin Scorsese,186691
+776,tt1000776,Movie Title 776,2023,154,Thriller,8.5,Christopher Nolan,426395
+777,tt1000777,Movie Title 777,2021,118,"Adventure, Action",8.2,Quentin Tarantino,1756525
+778,tt1000778,Movie Title 778,2010,116,"Sci-Fi, Action, History",9.4,Steven Spielberg,1477414
+779,tt1000779,Movie Title 779,1983,174,"History, Western",7.5,Quentin Tarantino,1977049
+780,tt1000780,Movie Title 780,2003,108,"Horror, Animation",7.6,Bong Joon Ho,689879
+781,tt1000781,Movie Title 781,1973,111,"Crime, Action, Adventure",8.2,Quentin Tarantino,1228160
+782,tt1000782,Movie Title 782,1977,146,"Thriller, Romance, Sci-Fi",7.5,Bong Joon Ho,1176278
+783,tt1000783,Movie Title 783,1985,102,"Biography, Drama",8.9,Bong Joon Ho,1092978
+784,tt1000784,Movie Title 784,2011,133,"Horror, Drama, Romance",8.9,Quentin Tarantino,911919
+785,tt1000785,Movie Title 785,1981,145,"Fantasy, Crime, Western",9.3,Christopher Nolan,1968174
+786,tt1000786,Movie Title 786,1986,177,"Crime, Adventure",7.9,Hayao Miyazaki,1474270
+787,tt1000787,Movie Title 787,2021,109,Horror,7.1,Bong Joon Ho,1382746
+788,tt1000788,Movie Title 788,2017,162,"History, Crime",8.8,Martin Scorsese,65995
+789,tt1000789,Movie Title 789,2001,98,"Crime, Horror",8.8,Greta Gerwig,64223
+790,tt1000790,Movie Title 790,1988,147,"Adventure, Romance, Thriller",8.7,Hayao Miyazaki,941037
+791,tt1000791,Movie Title 791,2000,135,"Biography, Thriller, Drama",9.7,Steven Spielberg,223268
+792,tt1000792,Movie Title 792,1987,111,Action,9.0,Greta Gerwig,1512334
+793,tt1000793,Movie Title 793,1981,118,"History, Fantasy, Action",9.5,Bong Joon Ho,1773640
+794,tt1000794,Movie Title 794,1977,141,"Romance, Horror, Western",7.4,Quentin Tarantino,218175
+795,tt1000795,Movie Title 795,1989,161,"Thriller, Action",7.8,Bong Joon Ho,111014
+796,tt1000796,Movie Title 796,2011,107,Biography,9.5,Martin Scorsese,384379
+797,tt1000797,Movie Title 797,1978,90,"Sci-Fi, Biography",9.5,Quentin Tarantino,705843
+798,tt1000798,Movie Title 798,2010,170,"Fantasy, Adventure, Action",9.3,Quentin Tarantino,14013
+799,tt1000799,Movie Title 799,2010,114,"Western, Animation",9.2,Martin Scorsese,1683477
+800,tt1000800,Movie Title 800,1979,175,"Action, History, Romance",8.4,Hayao Miyazaki,1655637
+801,tt1000801,Movie Title 801,1973,168,Sci-Fi,8.3,Christopher Nolan,938116
+802,tt1000802,Movie Title 802,2007,173,"Sci-Fi, Thriller",9.6,Hayao Miyazaki,1177117
+803,tt1000803,Movie Title 803,2022,153,"Thriller, Romance",7.8,Hayao Miyazaki,453742
+804,tt1000804,Movie Title 804,2014,104,"Horror, Drama, History",9.1,Bong Joon Ho,1497060
+805,tt1000805,Movie Title 805,1993,143,"Western, Crime",9.0,Christopher Nolan,1821661
+806,tt1000806,Movie Title 806,2014,109,"History, Romance",7.4,Christopher Nolan,1042042
+807,tt1000807,Movie Title 807,1997,98,"Horror, Thriller",8.0,Steven Spielberg,55402
+808,tt1000808,Movie Title 808,1982,160,"Action, Fantasy, Animation",8.1,Greta Gerwig,1437148
+809,tt1000809,Movie Title 809,2005,143,"Crime, Horror, Thriller",8.9,Martin Scorsese,333828
+810,tt1000810,Movie Title 810,2000,138,Western,8.8,Quentin Tarantino,1851908
+811,tt1000811,Movie Title 811,1977,93,Thriller,7.9,Bong Joon Ho,1770125
+812,tt1000812,Movie Title 812,1979,168,Thriller,8.3,Christopher Nolan,276475
+813,tt1000813,Movie Title 813,2010,104,Romance,7.5,Steven Spielberg,362394
+814,tt1000814,Movie Title 814,1976,118,"Romance, Adventure",7.3,Steven Spielberg,105552
+815,tt1000815,Movie Title 815,2016,99,"History, Animation",8.3,Steven Spielberg,53070
+816,tt1000816,Movie Title 816,1988,115,"Animation, Sci-Fi, Thriller",7.6,Bong Joon Ho,676024
+817,tt1000817,Movie Title 817,2013,131,"Animation, Fantasy, Biography",7.9,Bong Joon Ho,1571803
+818,tt1000818,Movie Title 818,2005,105,Thriller,7.8,Quentin Tarantino,114453
+819,tt1000819,Movie Title 819,1987,114,"Fantasy, Crime, Adventure",8.5,Christopher Nolan,1675971
+820,tt1000820,Movie Title 820,1979,151,Crime,7.0,Christopher Nolan,1167034
+821,tt1000821,Movie Title 821,1984,177,"Western, Biography, Action",7.1,Hayao Miyazaki,1905525
+822,tt1000822,Movie Title 822,2003,130,"Animation, Thriller",9.7,Steven Spielberg,1514835
+823,tt1000823,Movie Title 823,1983,148,Animation,7.6,Quentin Tarantino,1687997
+824,tt1000824,Movie Title 824,1986,96,Crime,8.1,Bong Joon Ho,463291
+825,tt1000825,Movie Title 825,2000,172,Crime,8.4,Hayao Miyazaki,1917989
+826,tt1000826,Movie Title 826,1990,105,"Romance, Adventure, Western",8.3,Martin Scorsese,1903271
+827,tt1000827,Movie Title 827,1971,132,"Drama, Biography, Thriller",7.5,Hayao Miyazaki,1985326
+828,tt1000828,Movie Title 828,2020,131,"Crime, Western",8.4,Greta Gerwig,73502
+829,tt1000829,Movie Title 829,2008,153,"Fantasy, History",8.2,Greta Gerwig,1108820
+830,tt1000830,Movie Title 830,1983,174,"Drama, Romance, Sci-Fi",8.4,Hayao Miyazaki,80780
+831,tt1000831,Movie Title 831,1987,165,Western,8.3,Bong Joon Ho,463269
+832,tt1000832,Movie Title 832,1972,168,Thriller,9.4,Christopher Nolan,1771843
+833,tt1000833,Movie Title 833,1973,155,"Fantasy, Sci-Fi",7.3,Greta Gerwig,1812494
+834,tt1000834,Movie Title 834,1984,129,"Animation, Horror, Adventure",7.8,Quentin Tarantino,1624886
+835,tt1000835,Movie Title 835,2005,168,Thriller,7.8,Martin Scorsese,355053
+836,tt1000836,Movie Title 836,2009,92,"Biography, Fantasy",9.0,Greta Gerwig,426668
+837,tt1000837,Movie Title 837,2014,157,"Action, Drama",9.2,Quentin Tarantino,1784410
+838,tt1000838,Movie Title 838,2003,103,Thriller,8.2,Christopher Nolan,937156
+839,tt1000839,Movie Title 839,2003,129,Animation,9.2,Steven Spielberg,653858
+840,tt1000840,Movie Title 840,1982,176,"Horror, Fantasy, Western",8.4,Christopher Nolan,1500525
+841,tt1000841,Movie Title 841,1981,140,Action,7.2,Quentin Tarantino,1408172
+842,tt1000842,Movie Title 842,2015,171,"Crime, Animation",7.4,Christopher Nolan,1649086
+843,tt1000843,Movie Title 843,1987,167,Animation,8.6,Bong Joon Ho,666431
+844,tt1000844,Movie Title 844,1991,127,"Drama, Crime",9.7,Hayao Miyazaki,1115504
+845,tt1000845,Movie Title 845,1990,160,Action,8.1,Greta Gerwig,1274268
+846,tt1000846,Movie Title 846,1979,132,Adventure,9.4,Quentin Tarantino,1206963
+847,tt1000847,Movie Title 847,1990,115,Thriller,9.3,Bong Joon Ho,686003
+848,tt1000848,Movie Title 848,1977,180,"Crime, Drama",8.3,Christopher Nolan,1251011
+849,tt1000849,Movie Title 849,1979,110,Thriller,7.3,Quentin Tarantino,1099993
+850,tt1000850,Movie Title 850,2004,144,"Horror, History",7.6,Quentin Tarantino,271281
+851,tt1000851,Movie Title 851,2017,90,"Thriller, Drama",9.7,Quentin Tarantino,756576
+852,tt1000852,Movie Title 852,1977,150,Biography,7.4,Greta Gerwig,1479145
+853,tt1000853,Movie Title 853,2007,170,Adventure,7.8,Christopher Nolan,1528717
+854,tt1000854,Movie Title 854,1984,96,Action,9.2,Quentin Tarantino,106986
+855,tt1000855,Movie Title 855,2019,114,"Drama, Adventure, Action",8.8,Quentin Tarantino,1941512
+856,tt1000856,Movie Title 856,2012,123,"Drama, Western",7.0,Steven Spielberg,961264
+857,tt1000857,Movie Title 857,1986,154,"Romance, Animation",7.3,Quentin Tarantino,1338469
+858,tt1000858,Movie Title 858,2012,150,"Western, Action, Sci-Fi",9.7,Greta Gerwig,1950774
+859,tt1000859,Movie Title 859,2010,112,"Drama, Action",7.4,Bong Joon Ho,981707
+860,tt1000860,Movie Title 860,2012,114,"Romance, Western",7.7,Greta Gerwig,192685
+861,tt1000861,Movie Title 861,1990,179,Western,7.1,Hayao Miyazaki,1064810
+862,tt1000862,Movie Title 862,2019,162,"Horror, Adventure",7.8,Bong Joon Ho,1367469
+863,tt1000863,Movie Title 863,1973,107,"Adventure, Fantasy, Drama",7.2,Quentin Tarantino,1224168
+864,tt1000864,Movie Title 864,1993,170,"Animation, Horror",9.5,Steven Spielberg,212941
+865,tt1000865,Movie Title 865,1972,137,"Thriller, Horror",8.5,Christopher Nolan,653620
+866,tt1000866,Movie Title 866,1975,103,"Drama, Thriller, Animation",8.0,Greta Gerwig,14991
+867,tt1000867,Movie Title 867,2011,121,"Fantasy, Biography, Horror",7.4,Bong Joon Ho,1884864
+868,tt1000868,Movie Title 868,1987,132,"Biography, Thriller",7.9,Steven Spielberg,1672166
+869,tt1000869,Movie Title 869,1985,147,"Adventure, Biography",9.1,Christopher Nolan,811456
+870,tt1000870,Movie Title 870,2002,140,"Sci-Fi, Fantasy, History",9.8,Quentin Tarantino,1754376
+871,tt1000871,Movie Title 871,1995,171,"Fantasy, Sci-Fi",7.5,Bong Joon Ho,453167
+872,tt1000872,Movie Title 872,1999,127,"History, Thriller",8.0,Martin Scorsese,1509998
+873,tt1000873,Movie Title 873,1995,92,"Adventure, Thriller",9.8,Greta Gerwig,40577
+874,tt1000874,Movie Title 874,1978,125,Animation,7.4,Christopher Nolan,692771
+875,tt1000875,Movie Title 875,2001,133,"Horror, Adventure, Romance",8.8,Quentin Tarantino,545373
+876,tt1000876,Movie Title 876,1980,169,"Action, Thriller",8.4,Hayao Miyazaki,887634
+877,tt1000877,Movie Title 877,2003,130,"Horror, History",8.2,Martin Scorsese,1674870
+878,tt1000878,Movie Title 878,1990,127,"Western, Thriller",9.7,Steven Spielberg,1984833
+879,tt1000879,Movie Title 879,1979,174,"Horror, Sci-Fi, History",8.2,Christopher Nolan,1156672
+880,tt1000880,Movie Title 880,2002,101,"Romance, Sci-Fi",8.3,Martin Scorsese,309509
+881,tt1000881,Movie Title 881,2018,162,"Western, Biography",7.9,Christopher Nolan,1389269
+882,tt1000882,Movie Title 882,2006,171,Drama,9.8,Greta Gerwig,1981233
+883,tt1000883,Movie Title 883,1998,141,"Horror, Biography",8.9,Christopher Nolan,1660652
+884,tt1000884,Movie Title 884,2002,115,"Biography, Thriller",8.5,Martin Scorsese,1968972
+885,tt1000885,Movie Title 885,1973,102,"Fantasy, Action",9.8,Steven Spielberg,949488
+886,tt1000886,Movie Title 886,1997,160,Romance,8.2,Christopher Nolan,380852
+887,tt1000887,Movie Title 887,1987,178,"History, Action",9.5,Martin Scorsese,139200
+888,tt1000888,Movie Title 888,1993,166,"Biography, Romance",8.1,Christopher Nolan,857420
+889,tt1000889,Movie Title 889,2023,102,"Adventure, Fantasy",9.5,Steven Spielberg,24534
+890,tt1000890,Movie Title 890,2022,137,History,9.2,Martin Scorsese,84093
+891,tt1000891,Movie Title 891,1988,155,"Animation, Crime, Romance",9.4,Quentin Tarantino,525200
+892,tt1000892,Movie Title 892,1982,125,"Western, Horror",9.1,Christopher Nolan,99681
+893,tt1000893,Movie Title 893,1998,142,"Adventure, Horror, History",9.1,Bong Joon Ho,1223859
+894,tt1000894,Movie Title 894,1987,152,Action,8.0,Bong Joon Ho,892563
+895,tt1000895,Movie Title 895,1975,94,"Thriller, Adventure",7.6,Quentin Tarantino,1959478
+896,tt1000896,Movie Title 896,2004,93,"Sci-Fi, Drama",9.0,Martin Scorsese,1473339
+897,tt1000897,Movie Title 897,1992,125,"Drama, Horror",7.0,Bong Joon Ho,1741253
+898,tt1000898,Movie Title 898,2017,102,Horror,9.2,Greta Gerwig,1764372
+899,tt1000899,Movie Title 899,1987,156,"Crime, Biography, Horror",8.9,Steven Spielberg,977219
+900,tt1000900,Movie Title 900,2017,168,"Biography, History",7.0,Martin Scorsese,1546203
+901,tt1000901,Movie Title 901,1992,110,"Fantasy, Animation, Action",9.2,Hayao Miyazaki,523037
+902,tt1000902,Movie Title 902,1996,157,"Western, Crime",8.5,Steven Spielberg,1815624
+903,tt1000903,Movie Title 903,1978,135,Thriller,7.1,Greta Gerwig,424628
+904,tt1000904,Movie Title 904,1976,155,"Romance, Animation, Drama",7.9,Hayao Miyazaki,1639001
+905,tt1000905,Movie Title 905,1977,166,"Fantasy, Action, Biography",7.8,Quentin Tarantino,1302625
+906,tt1000906,Movie Title 906,2019,144,"Sci-Fi, Western, Horror",9.1,Steven Spielberg,921392
+907,tt1000907,Movie Title 907,1993,127,"Fantasy, Action",8.2,Greta Gerwig,310611
+908,tt1000908,Movie Title 908,2019,161,"Fantasy, Biography",9.9,Martin Scorsese,448254
+909,tt1000909,Movie Title 909,1992,104,Western,9.7,Greta Gerwig,1103431
+910,tt1000910,Movie Title 910,1990,117,Action,8.7,Greta Gerwig,490903
+911,tt1000911,Movie Title 911,1997,136,"Animation, Horror, Biography",7.1,Hayao Miyazaki,656793
+912,tt1000912,Movie Title 912,2020,93,"Fantasy, Thriller, Action",9.2,Bong Joon Ho,1973564
+913,tt1000913,Movie Title 913,1974,107,"Horror, Action",8.8,Quentin Tarantino,64615
+914,tt1000914,Movie Title 914,1986,175,Adventure,8.3,Quentin Tarantino,1154719
+915,tt1000915,Movie Title 915,1988,125,Western,7.9,Christopher Nolan,1012738
+916,tt1000916,Movie Title 916,1993,124,"Animation, Drama, Crime",7.1,Quentin Tarantino,325030
+917,tt1000917,Movie Title 917,1997,97,"Sci-Fi, Horror, History",8.6,Hayao Miyazaki,1420267
+918,tt1000918,Movie Title 918,2018,129,Adventure,9.2,Hayao Miyazaki,1444675
+919,tt1000919,Movie Title 919,2000,132,"Romance, Western",7.8,Hayao Miyazaki,91039
+920,tt1000920,Movie Title 920,1975,96,"Fantasy, Thriller",9.2,Quentin Tarantino,800093
+921,tt1000921,Movie Title 921,2000,122,"Horror, Thriller",7.8,Martin Scorsese,287420
+922,tt1000922,Movie Title 922,2008,169,"Adventure, Horror, Romance",9.0,Bong Joon Ho,821260
+923,tt1000923,Movie Title 923,1992,165,Biography,9.6,Steven Spielberg,1558272
+924,tt1000924,Movie Title 924,1998,159,Animation,8.2,Greta Gerwig,1832953
+925,tt1000925,Movie Title 925,1984,175,"Crime, Horror",8.9,Christopher Nolan,1625662
+926,tt1000926,Movie Title 926,2015,92,Adventure,9.2,Greta Gerwig,1181844
+927,tt1000927,Movie Title 927,2023,98,Adventure,8.7,Bong Joon Ho,1310000
+928,tt1000928,Movie Title 928,2014,128,"Drama, History, Adventure",8.1,Quentin Tarantino,600368
+929,tt1000929,Movie Title 929,2014,167,Animation,8.9,Greta Gerwig,39547
+930,tt1000930,Movie Title 930,2023,173,"Adventure, Animation, Horror",7.9,Steven Spielberg,367744
+931,tt1000931,Movie Title 931,2007,171,"Action, Sci-Fi, Adventure",8.7,Martin Scorsese,1199014
+932,tt1000932,Movie Title 932,2017,154,Adventure,7.7,Greta Gerwig,159269
+933,tt1000933,Movie Title 933,2008,151,"Adventure, History, Biography",7.0,Hayao Miyazaki,1705297
+934,tt1000934,Movie Title 934,2023,148,"Thriller, Western, Horror",8.6,Martin Scorsese,1297931
+935,tt1000935,Movie Title 935,1982,129,Fantasy,8.2,Steven Spielberg,860737
+936,tt1000936,Movie Title 936,1993,118,"Animation, Western",9.1,Steven Spielberg,1602080
+937,tt1000937,Movie Title 937,2020,136,"Adventure, Romance",8.6,Greta Gerwig,1315838
+938,tt1000938,Movie Title 938,2006,121,Western,9.9,Hayao Miyazaki,306744
+939,tt1000939,Movie Title 939,1983,93,"History, Fantasy",7.2,Greta Gerwig,1417714
+940,tt1000940,Movie Title 940,1995,169,"Romance, Animation",7.5,Greta Gerwig,1809031
+941,tt1000941,Movie Title 941,2017,175,Fantasy,7.5,Quentin Tarantino,1545846
+942,tt1000942,Movie Title 942,1976,176,"Western, Action, Adventure",8.6,Steven Spielberg,1990336
+943,tt1000943,Movie Title 943,2020,138,Action,7.7,Christopher Nolan,634832
+944,tt1000944,Movie Title 944,1998,178,"Western, Horror, History",7.4,Greta Gerwig,849622
+945,tt1000945,Movie Title 945,2001,126,"Western, Horror, Action",9.2,Martin Scorsese,1867266
+946,tt1000946,Movie Title 946,1981,163,"Drama, Biography",7.4,Christopher Nolan,1603257
+947,tt1000947,Movie Title 947,2008,164,"Adventure, Crime",7.8,Greta Gerwig,1302552
+948,tt1000948,Movie Title 948,2001,133,Fantasy,9.1,Hayao Miyazaki,217627
+949,tt1000949,Movie Title 949,1984,113,"Fantasy, Adventure, Action",8.6,Bong Joon Ho,1923380
+950,tt1000950,Movie Title 950,2014,96,"Horror, Biography",8.3,Quentin Tarantino,394320
+951,tt1000951,Movie Title 951,1975,106,"Crime, Adventure, Romance",7.6,Steven Spielberg,1995924
+952,tt1000952,Movie Title 952,1974,151,"Biography, Crime, Animation",7.5,Bong Joon Ho,1687466
+953,tt1000953,Movie Title 953,2008,120,"Action, Horror, Sci-Fi",7.8,Steven Spielberg,327905
+954,tt1000954,Movie Title 954,2002,161,Fantasy,7.6,Steven Spielberg,1100133
+955,tt1000955,Movie Title 955,2021,102,Thriller,8.3,Greta Gerwig,1359627
+956,tt1000956,Movie Title 956,2017,132,"Action, Sci-Fi, Romance",7.5,Steven Spielberg,1718133
+957,tt1000957,Movie Title 957,1983,124,"Biography, Crime",9.1,Greta Gerwig,487331
+958,tt1000958,Movie Title 958,2001,163,Fantasy,8.1,Christopher Nolan,820871
+959,tt1000959,Movie Title 959,2000,161,"Horror, Animation",9.6,Martin Scorsese,694831
+960,tt1000960,Movie Title 960,1972,107,"Action, Horror",8.6,Christopher Nolan,1030472
+961,tt1000961,Movie Title 961,1996,155,"Horror, History, Animation",8.4,Greta Gerwig,275160
+962,tt1000962,Movie Title 962,1979,162,"Crime, Horror",7.6,Hayao Miyazaki,95099
+963,tt1000963,Movie Title 963,2011,147,Sci-Fi,8.9,Greta Gerwig,1388118
+964,tt1000964,Movie Title 964,2019,109,"Drama, Animation, Western",7.7,Steven Spielberg,1425244
+965,tt1000965,Movie Title 965,2017,168,"History, Crime",9.6,Christopher Nolan,38425
+966,tt1000966,Movie Title 966,1985,154,"Fantasy, Western, Thriller",8.5,Bong Joon Ho,1161173
+967,tt1000967,Movie Title 967,1993,108,"Horror, Western",8.9,Christopher Nolan,703624
+968,tt1000968,Movie Title 968,1971,138,"Action, Fantasy",8.1,Christopher Nolan,302484
+969,tt1000969,Movie Title 969,2014,119,Romance,7.9,Steven Spielberg,1981813
+970,tt1000970,Movie Title 970,1985,124,Western,8.5,Steven Spielberg,945169
+971,tt1000971,Movie Title 971,1989,109,"Sci-Fi, Horror",9.5,Steven Spielberg,527890
+972,tt1000972,Movie Title 972,1975,150,Fantasy,8.4,Greta Gerwig,1263342
+973,tt1000973,Movie Title 973,1986,130,History,9.5,Martin Scorsese,399113
+974,tt1000974,Movie Title 974,1970,117,Fantasy,8.5,Steven Spielberg,1466033
+975,tt1000975,Movie Title 975,2001,90,Action,9.0,Martin Scorsese,1262154
+976,tt1000976,Movie Title 976,2008,139,"Sci-Fi, Crime, Romance",9.9,Quentin Tarantino,1782002
+977,tt1000977,Movie Title 977,2020,125,"Horror, Romance",9.1,Quentin Tarantino,1057258
+978,tt1000978,Movie Title 978,1976,147,Fantasy,9.5,Martin Scorsese,176210
+979,tt1000979,Movie Title 979,1997,133,"Fantasy, Thriller",7.6,Christopher Nolan,1600295
+980,tt1000980,Movie Title 980,2017,136,Sci-Fi,8.1,Steven Spielberg,274972
+981,tt1000981,Movie Title 981,2006,92,Animation,9.1,Christopher Nolan,930365
+982,tt1000982,Movie Title 982,1985,100,"Horror, Action",8.7,Christopher Nolan,214531
+983,tt1000983,Movie Title 983,1999,129,"Biography, Drama",7.8,Hayao Miyazaki,821020
+984,tt1000984,Movie Title 984,2007,153,"Fantasy, Adventure, Sci-Fi",9.9,Quentin Tarantino,1892804
+985,tt1000985,Movie Title 985,1995,103,"Crime, Sci-Fi",7.1,Bong Joon Ho,1742728
+986,tt1000986,Movie Title 986,1988,116,History,7.0,Bong Joon Ho,179194
+987,tt1000987,Movie Title 987,2004,106,"Sci-Fi, Crime",9.8,Steven Spielberg,804298
+988,tt1000988,Movie Title 988,2008,156,"Adventure, Animation",7.5,Hayao Miyazaki,565384
+989,tt1000989,Movie Title 989,2016,167,"History, Horror",7.5,Greta Gerwig,1645115
+990,tt1000990,Movie Title 990,2022,120,Horror,9.2,Steven Spielberg,1131344
+991,tt1000991,Movie Title 991,2016,138,"Romance, Horror, Fantasy",8.2,Bong Joon Ho,1621001
+992,tt1000992,Movie Title 992,1995,110,"Biography, Sci-Fi, Horror",7.7,Bong Joon Ho,393025
+993,tt1000993,Movie Title 993,2004,137,"Crime, Drama, Western",9.7,Bong Joon Ho,502152
+994,tt1000994,Movie Title 994,2017,98,"Biography, Thriller, Fantasy",7.6,Christopher Nolan,1122304
+995,tt1000995,Movie Title 995,2007,116,"Adventure, Horror",8.8,Greta Gerwig,1458972
+996,tt1000996,Movie Title 996,2012,97,"History, Western",7.6,Bong Joon Ho,1503446
+997,tt1000997,Movie Title 997,1988,133,Animation,9.7,Greta Gerwig,1814932
+998,tt1000998,Movie Title 998,1983,100,"Fantasy, Sci-Fi, Western",9.4,Steven Spielberg,1505703
+999,tt1000999,Movie Title 999,2005,95,"Horror, Animation",7.9,Bong Joon Ho,1861917
+1000,tt1001000,Movie Title 1000,2005,130,"Animation, Drama, Crime",9.4,Steven Spielberg,1883962

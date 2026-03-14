@@ -1,0 +1,14 @@
+# Kurulum dosyalarını yükleme
+Output/
+*.exe
+
+# Python gereksizleri
+__pycache__/
+*.pyc
+
+# Veritabanı (Eğer her seferinde temiz oluşsun istiyorsan)
+*.db
+
+# Klasör ayarları
+.idea/
+.vscode/
